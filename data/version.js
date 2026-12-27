@@ -1,2 +1,2 @@
 // 由 etl/build_data.py 自動產生，供 index.html 快取破壞用。
-window.__SEED_V = "2026-12-27T20:40:06+08:00";
+window.__SEED_V = "2026-12-28T02:24:24+08:00";
