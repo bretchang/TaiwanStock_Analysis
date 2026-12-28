@@ -1,6 +1,6 @@
 // 由 etl/build_data.py 自動產生，請勿手動編輯。
 window.SEED_DATA = {
- "updated_at": "2026-12-28T02:24:24+08:00",
+ "updated_at": "2026-12-28T23:31:07+08:00",
  "source": "FinMind",
  "config": {
   "thresholds": {
@@ -3038,8 +3038,8 @@ window.SEED_DATA = {
    "fetched_at": "2026-12-28T02:19:26+08:00",
    "quote": {
     "close": 2120.0,
-    "date": "2026-12-24",
-    "spread": 55.0,
+    "date": "2026-12-28",
+    "spread": 0.0,
     "pe_ttm": 21.6
    }
   },
@@ -3550,10 +3550,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:19:29+08:00",
    "quote": {
-    "close": 82.3,
-    "date": "2026-12-24",
-    "spread": 0.2,
-    "pe_ttm": 12.1
+    "close": 81.6,
+    "date": "2026-12-28",
+    "spread": -0.7,
+    "pe_ttm": 12.0
    }
   },
   {
@@ -4063,9 +4063,9 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:19:32+08:00",
    "quote": {
-    "close": 46.65,
-    "date": "2026-12-24",
-    "spread": -0.6,
+    "close": 46.5,
+    "date": "2026-12-28",
+    "spread": -0.15,
     "pe_ttm": 8.7
    }
   },
@@ -4576,10 +4576,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:19:34+08:00",
    "quote": {
-    "close": 3515.0,
-    "date": "2026-12-24",
-    "spread": 5.0,
-    "pe_ttm": 56.4
+    "close": 3475.0,
+    "date": "2026-12-28",
+    "spread": -40.0,
+    "pe_ttm": 55.7
    }
   },
   {
@@ -5089,10 +5089,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:19:37+08:00",
    "quote": {
-    "close": 437.0,
-    "date": "2026-12-24",
-    "spread": -1.5,
-    "pe_ttm": 13.4
+    "close": 433.0,
+    "date": "2026-12-28",
+    "spread": -4.0,
+    "pe_ttm": 13.3
    }
   },
   {
@@ -5602,10 +5602,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:19:39+08:00",
    "quote": {
-    "close": 4125.0,
-    "date": "2026-12-24",
-    "spread": -75.0,
-    "pe_ttm": 44.1
+    "close": 3810.0,
+    "date": "2026-12-28",
+    "spread": -315.0,
+    "pe_ttm": 40.7
    }
   },
   {
@@ -6115,10 +6115,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:19:42+08:00",
    "quote": {
-    "close": 6445.0,
-    "date": "2026-12-24",
-    "spread": 415.0,
-    "pe_ttm": 130.2
+    "close": 6025.0,
+    "date": "2026-12-28",
+    "spread": -420.0,
+    "pe_ttm": 121.7
    }
   },
   {
@@ -6628,10 +6628,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:19:44+08:00",
    "quote": {
-    "close": 387.0,
-    "date": "2026-12-24",
-    "spread": -3.5,
-    "pe_ttm": 13.3
+    "close": 378.5,
+    "date": "2026-12-28",
+    "spread": -8.5,
+    "pe_ttm": 13.1
    }
   },
   {
@@ -7141,10 +7141,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:19:47+08:00",
    "quote": {
-    "close": 830.0,
-    "date": "2026-12-24",
-    "spread": -26.0,
-    "pe_ttm": 28.5
+    "close": 890.0,
+    "date": "2026-12-28",
+    "spread": 60.0,
+    "pe_ttm": 30.6
    }
   },
   {
@@ -7654,10 +7654,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:19:49+08:00",
    "quote": {
-    "close": 1345.0,
-    "date": "2026-12-24",
-    "spread": -25.0,
-    "pe_ttm": 13.6
+    "close": 1215.0,
+    "date": "2026-12-28",
+    "spread": -130.0,
+    "pe_ttm": 12.3
    }
   },
   {
@@ -8167,10 +8167,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:19:51+08:00",
    "quote": {
-    "close": 185.5,
-    "date": "2026-12-24",
-    "spread": -0.5,
-    "pe_ttm": 61.2
+    "close": 180.0,
+    "date": "2026-12-28",
+    "spread": -5.5,
+    "pe_ttm": 59.4
    }
   },
   {
@@ -8680,9 +8680,9 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:19:54+08:00",
    "quote": {
-    "close": 242.0,
-    "date": "2026-12-24",
-    "spread": 5.0,
+    "close": 240.5,
+    "date": "2026-12-28",
+    "spread": -1.5,
     "pe_ttm_label": "本益比為負"
    }
   },
@@ -9193,10 +9193,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:19:56+08:00",
    "quote": {
-    "close": 315.0,
-    "date": "2026-12-24",
-    "spread": -2.0,
-    "pe_ttm": 211.4
+    "close": 304.0,
+    "date": "2026-12-28",
+    "spread": -11.0,
+    "pe_ttm": 204.0
    }
   },
   {
@@ -9706,10 +9706,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:19:58+08:00",
    "quote": {
-    "close": 98.1,
-    "date": "2026-12-24",
-    "spread": -1.9,
-    "pe_ttm": 6.1
+    "close": 96.5,
+    "date": "2026-12-28",
+    "spread": -1.6,
+    "pe_ttm": 6.0
    }
   },
   {
@@ -10220,8 +10220,8 @@ window.SEED_DATA = {
    "fetched_at": "2026-12-28T02:20:01+08:00",
    "quote": {
     "close": 270.0,
-    "date": "2026-12-24",
-    "spread": -6.5,
+    "date": "2026-12-28",
+    "spread": 0.0,
     "pe_ttm": 5.2
    }
   },
@@ -10732,10 +10732,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:20:04+08:00",
    "quote": {
-    "close": 1610.0,
-    "date": "2026-12-24",
-    "spread": 50.0,
-    "pe_ttm": 4.6
+    "close": 1650.0,
+    "date": "2026-12-28",
+    "spread": 40.0,
+    "pe_ttm": 4.7
    }
   },
   {
@@ -11245,9 +11245,9 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:20:06+08:00",
    "quote": {
-    "close": 210.5,
-    "date": "2026-12-24",
-    "spread": 1.5,
+    "close": 207.0,
+    "date": "2026-12-28",
+    "spread": -3.5,
     "pe_ttm": 2.1
    }
   },
@@ -11758,10 +11758,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:20:08+08:00",
    "quote": {
-    "close": 813.0,
-    "date": "2026-12-24",
-    "spread": -20.0,
-    "pe_ttm": 3.0
+    "close": 779.0,
+    "date": "2026-12-28",
+    "spread": -34.0,
+    "pe_ttm": 2.9
    }
   },
   {
@@ -12271,10 +12271,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:20:11+08:00",
    "quote": {
-    "close": 323.0,
-    "date": "2026-12-24",
+    "close": 327.0,
+    "date": "2026-12-28",
     "spread": 4.0,
-    "pe_ttm": 18.3
+    "pe_ttm": 18.6
    }
   },
   {
@@ -12784,10 +12784,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:20:13+08:00",
    "quote": {
-    "close": 121.0,
-    "date": "2026-12-24",
-    "spread": 3.0,
-    "pe_ttm": 19.0
+    "close": 119.5,
+    "date": "2026-12-28",
+    "spread": -1.5,
+    "pe_ttm": 18.8
    }
   },
   {
@@ -13297,10 +13297,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:20:16+08:00",
    "quote": {
-    "close": 211.0,
-    "date": "2026-12-24",
-    "spread": 5.5,
-    "pe_ttm": 18.4
+    "close": 209.0,
+    "date": "2026-12-28",
+    "spread": -2.0,
+    "pe_ttm": 18.3
    }
   },
   {
@@ -13810,10 +13810,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:20:19+08:00",
    "quote": {
-    "close": 48.35,
-    "date": "2026-12-24",
-    "spread": 0.8,
-    "pe_ttm": 27.3
+    "close": 47.2,
+    "date": "2026-12-28",
+    "spread": -1.15,
+    "pe_ttm": 26.7
    }
   },
   {
@@ -14323,10 +14323,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:20:21+08:00",
    "quote": {
-    "close": 3250.0,
-    "date": "2026-12-24",
-    "spread": 160.0,
-    "pe_ttm": 34.8
+    "close": 3185.0,
+    "date": "2026-12-28",
+    "spread": -65.0,
+    "pe_ttm": 34.1
    }
   },
   {
@@ -14836,10 +14836,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:20:24+08:00",
    "quote": {
-    "close": 520.0,
-    "date": "2026-12-24",
-    "spread": 11.0,
-    "pe_ttm": 17.9
+    "close": 511.0,
+    "date": "2026-12-28",
+    "spread": -9.0,
+    "pe_ttm": 17.6
    }
   },
   {
@@ -15349,10 +15349,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:20:26+08:00",
    "quote": {
-    "close": 225.0,
-    "date": "2026-12-24",
-    "spread": 6.5,
-    "pe_ttm": 27.7
+    "close": 222.0,
+    "date": "2026-12-28",
+    "spread": -3.0,
+    "pe_ttm": 27.3
    }
   },
   {
@@ -15862,10 +15862,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:20:29+08:00",
    "quote": {
-    "close": 407.5,
-    "date": "2026-12-24",
-    "spread": 15.5,
-    "pe_ttm": 29.1
+    "close": 410.0,
+    "date": "2026-12-28",
+    "spread": 2.5,
+    "pe_ttm": 29.3
    }
   },
   {
@@ -16375,10 +16375,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:20:31+08:00",
    "quote": {
-    "close": 35.0,
-    "date": "2026-12-24",
-    "spread": 1.55,
-    "pe_ttm": 11.6
+    "close": 34.25,
+    "date": "2026-12-28",
+    "spread": -0.75,
+    "pe_ttm": 11.4
    }
   },
   {
@@ -16888,10 +16888,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:20:34+08:00",
    "quote": {
-    "close": 561.0,
-    "date": "2026-12-24",
-    "spread": 29.0,
-    "pe_ttm": 27.5
+    "close": 553.0,
+    "date": "2026-12-28",
+    "spread": -8.0,
+    "pe_ttm": 27.1
    }
   },
   {
@@ -17401,10 +17401,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:20:37+08:00",
    "quote": {
-    "close": 459.5,
-    "date": "2026-12-24",
-    "spread": 14.5,
-    "pe_ttm": 36.8
+    "close": 453.5,
+    "date": "2026-12-28",
+    "spread": -6.0,
+    "pe_ttm": 36.3
    }
   },
   {
@@ -17914,10 +17914,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:20:39+08:00",
    "quote": {
-    "close": 357.5,
-    "date": "2026-12-24",
-    "spread": 3.0,
-    "pe_ttm": 36.7
+    "close": 356.0,
+    "date": "2026-12-28",
+    "spread": -1.5,
+    "pe_ttm": 36.5
    }
   },
   {
@@ -18427,10 +18427,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:20:42+08:00",
    "quote": {
-    "close": 612.0,
-    "date": "2026-12-24",
-    "spread": 25.0,
-    "pe_ttm": 17.9
+    "close": 603.0,
+    "date": "2026-12-28",
+    "spread": -9.0,
+    "pe_ttm": 17.6
    }
   },
   {
@@ -18940,10 +18940,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:20:44+08:00",
    "quote": {
-    "close": 482.0,
-    "date": "2026-12-24",
-    "spread": 5.5,
-    "pe_ttm": 16.3
+    "close": 480.5,
+    "date": "2026-12-28",
+    "spread": -1.5,
+    "pe_ttm": 16.2
    }
   },
   {
@@ -19453,10 +19453,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:20:47+08:00",
    "quote": {
-    "close": 178.5,
-    "date": "2026-12-24",
-    "spread": 7.5,
-    "pe_ttm": 28.8
+    "close": 175.5,
+    "date": "2026-12-28",
+    "spread": -3.0,
+    "pe_ttm": 28.3
    }
   },
   {
@@ -19966,10 +19966,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:20:49+08:00",
    "quote": {
-    "close": 2325.0,
-    "date": "2026-12-24",
-    "spread": 210.0,
-    "pe_ttm": 25.6
+    "close": 2435.0,
+    "date": "2026-12-28",
+    "spread": 110.0,
+    "pe_ttm": 26.8
    }
   },
   {
@@ -20479,10 +20479,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:20:51+08:00",
    "quote": {
-    "close": 795.0,
-    "date": "2026-12-24",
-    "spread": 36.0,
-    "pe_ttm": 17.8
+    "close": 800.0,
+    "date": "2026-12-28",
+    "spread": 5.0,
+    "pe_ttm": 17.9
    }
   },
   {
@@ -20992,10 +20992,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:20:54+08:00",
    "quote": {
-    "close": 4925.0,
-    "date": "2026-12-24",
-    "spread": 445.0,
-    "pe_ttm": 89.8
+    "close": 5120.0,
+    "date": "2026-12-28",
+    "spread": 195.0,
+    "pe_ttm": 93.3
    }
   },
   {
@@ -21505,10 +21505,9 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:20:56+08:00",
    "quote": {
-    "close": 75.6,
-    "date": "2026-12-24",
-    "spread": -0.9,
-    "pe_ttm_label": "本益比為負"
+    "close": 0.0,
+    "date": "2026-12-28",
+    "spread": 0.0
    }
   },
   {
@@ -22018,10 +22017,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:20:59+08:00",
    "quote": {
-    "close": 269.0,
-    "date": "2026-12-24",
-    "spread": -9.5,
-    "pe_ttm": 39.0
+    "close": 268.0,
+    "date": "2026-12-28",
+    "spread": -1.0,
+    "pe_ttm": 38.9
    }
   },
   {
@@ -22531,10 +22530,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:21:01+08:00",
    "quote": {
-    "close": 127.5,
-    "date": "2026-12-24",
-    "spread": -1.0,
-    "pe_ttm": 24.2
+    "close": 129.0,
+    "date": "2026-12-28",
+    "spread": 1.5,
+    "pe_ttm": 24.5
    }
   },
   {
@@ -23044,10 +23043,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:21:03+08:00",
    "quote": {
-    "close": 1285.0,
-    "date": "2026-12-24",
-    "spread": -60.0,
-    "pe_ttm": 79.1
+    "close": 1320.0,
+    "date": "2026-12-28",
+    "spread": 35.0,
+    "pe_ttm": 81.2
    }
   },
   {
@@ -23558,7 +23557,7 @@ window.SEED_DATA = {
    "fetched_at": "2026-12-28T02:21:06+08:00",
    "quote": {
     "close": 248.5,
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "spread": 0.0,
     "pe_ttm": 33.7
    }
@@ -24070,10 +24069,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:21:08+08:00",
    "quote": {
-    "close": 1150.0,
-    "date": "2026-12-24",
-    "spread": 5.0,
-    "pe_ttm": 18.3
+    "close": 1130.0,
+    "date": "2026-12-28",
+    "spread": -20.0,
+    "pe_ttm": 18.0
    }
   },
   {
@@ -24583,9 +24582,9 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:21:11+08:00",
    "quote": {
-    "close": 309.5,
-    "date": "2026-12-24",
-    "spread": -5.5,
+    "close": 309.0,
+    "date": "2026-12-28",
+    "spread": -0.5,
     "pe_ttm": 21.9
    }
   },
@@ -25096,9 +25095,9 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:21:13+08:00",
    "quote": {
-    "close": 26.95,
-    "date": "2026-12-24",
-    "spread": -0.25,
+    "close": 26.9,
+    "date": "2026-12-28",
+    "spread": -0.05,
     "pe_ttm": 2.7
    }
   },
@@ -25609,10 +25608,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:21:15+08:00",
    "quote": {
-    "close": 1035.0,
-    "date": "2026-12-24",
-    "spread": 45.0,
-    "pe_ttm": 31.1
+    "close": 1045.0,
+    "date": "2026-12-28",
+    "spread": 10.0,
+    "pe_ttm": 31.4
    }
   },
   {
@@ -26122,10 +26121,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:21:18+08:00",
    "quote": {
-    "close": 215.0,
-    "date": "2026-12-24",
-    "spread": 14.0,
-    "pe_ttm": 22.0
+    "close": 215.5,
+    "date": "2026-12-28",
+    "spread": 0.5,
+    "pe_ttm": 22.1
    }
   },
   {
@@ -26635,10 +26634,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:21:20+08:00",
    "quote": {
-    "close": 40.5,
-    "date": "2026-12-24",
-    "spread": 0.15,
-    "pe_ttm": 20.0
+    "close": 39.6,
+    "date": "2026-12-28",
+    "spread": -0.9,
+    "pe_ttm": 19.5
    }
   },
   {
@@ -27148,10 +27147,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:21:23+08:00",
    "quote": {
-    "close": 225.0,
-    "date": "2026-12-24",
-    "spread": 5.5,
-    "pe_ttm": 13.6
+    "close": 223.0,
+    "date": "2026-12-28",
+    "spread": -2.0,
+    "pe_ttm": 13.5
    }
   },
   {
@@ -27661,10 +27660,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:21:25+08:00",
    "quote": {
-    "close": 1675.0,
-    "date": "2026-12-24",
-    "spread": 130.0,
-    "pe_ttm": 6.2
+    "close": 1585.0,
+    "date": "2026-12-28",
+    "spread": -90.0,
+    "pe_ttm": 5.8
    }
   },
   {
@@ -28174,9 +28173,9 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:21:27+08:00",
    "quote": {
-    "close": 296.0,
-    "date": "2026-12-24",
-    "spread": 6.5,
+    "close": 295.5,
+    "date": "2026-12-28",
+    "spread": -0.5,
     "pe_ttm": 11.5
    }
   },
@@ -28687,9 +28686,9 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:21:30+08:00",
    "quote": {
-    "close": 147.0,
-    "date": "2026-12-24",
-    "spread": 3.5,
+    "close": 146.5,
+    "date": "2026-12-28",
+    "spread": -0.5,
     "pe_ttm": 9.1
    }
   },
@@ -29200,10 +29199,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:21:32+08:00",
    "quote": {
-    "close": 83.8,
-    "date": "2026-12-24",
-    "spread": 0.7,
-    "pe_ttm": 14.7
+    "close": 89.2,
+    "date": "2026-12-28",
+    "spread": 5.4,
+    "pe_ttm": 15.6
    }
   },
   {
@@ -29713,10 +29712,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:21:34+08:00",
    "quote": {
-    "close": 241.0,
-    "date": "2026-12-24",
-    "spread": 4.5,
-    "pe_ttm": 6.9
+    "close": 250.5,
+    "date": "2026-12-28",
+    "spread": 9.5,
+    "pe_ttm": 7.2
    }
   },
   {
@@ -30226,10 +30225,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:21:37+08:00",
    "quote": {
-    "close": 785.0,
-    "date": "2026-12-24",
-    "spread": 4.0,
-    "pe_ttm": 9.4
+    "close": 779.0,
+    "date": "2026-12-28",
+    "spread": -6.0,
+    "pe_ttm": 9.3
    }
   },
   {
@@ -30739,10 +30738,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:21:39+08:00",
    "quote": {
-    "close": 40.0,
-    "date": "2026-12-24",
-    "spread": 0.2,
-    "pe_ttm": 13.1
+    "close": 40.65,
+    "date": "2026-12-28",
+    "spread": 0.65,
+    "pe_ttm": 13.3
    }
   },
   {
@@ -31252,10 +31251,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:21:42+08:00",
    "quote": {
-    "close": 380.0,
-    "date": "2026-12-24",
-    "spread": 18.0,
-    "pe_ttm": 21.4
+    "close": 418.0,
+    "date": "2026-12-28",
+    "spread": 38.0,
+    "pe_ttm": 23.5
    }
   },
   {
@@ -31766,8 +31765,8 @@ window.SEED_DATA = {
    "fetched_at": "2026-12-28T02:21:44+08:00",
    "quote": {
     "close": 1675.0,
-    "date": "2026-12-24",
-    "spread": -40.0,
+    "date": "2026-12-28",
+    "spread": 0.0,
     "pe_ttm": 32.9
    }
   },
@@ -32278,10 +32277,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:21:47+08:00",
    "quote": {
-    "close": 2955.0,
-    "date": "2026-12-24",
-    "spread": -15.0,
-    "pe_ttm": 51.8
+    "close": 2950.0,
+    "date": "2026-12-28",
+    "spread": -5.0,
+    "pe_ttm": 51.7
    }
   },
   {
@@ -32791,10 +32790,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:21:49+08:00",
    "quote": {
-    "close": 894.0,
-    "date": "2026-12-24",
-    "spread": 24.0,
-    "pe_ttm": 22.0
+    "close": 887.0,
+    "date": "2026-12-28",
+    "spread": -7.0,
+    "pe_ttm": 21.8
    }
   },
   {
@@ -33304,10 +33303,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:21:51+08:00",
    "quote": {
-    "close": 30.4,
-    "date": "2026-12-24",
-    "spread": -0.3,
-    "pe_ttm": 17.6
+    "close": 29.9,
+    "date": "2026-12-28",
+    "spread": -0.5,
+    "pe_ttm": 17.3
    }
   },
   {
@@ -33817,10 +33816,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:21:54+08:00",
    "quote": {
-    "close": 262.5,
-    "date": "2026-12-24",
-    "spread": 2.0,
-    "pe_ttm": 24.6
+    "close": 258.5,
+    "date": "2026-12-28",
+    "spread": -4.0,
+    "pe_ttm": 24.2
    }
   },
   {
@@ -34330,10 +34329,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:21:56+08:00",
    "quote": {
-    "close": 21.2,
-    "date": "2026-12-24",
-    "spread": -0.3,
-    "pe_ttm": 265.0
+    "close": 20.7,
+    "date": "2026-12-28",
+    "spread": -0.5,
+    "pe_ttm": 258.7
    }
   },
   {
@@ -34843,10 +34842,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:21:59+08:00",
    "quote": {
-    "close": 189.0,
-    "date": "2026-12-24",
-    "spread": 2.5,
-    "pe_ttm": 16.3
+    "close": 185.5,
+    "date": "2026-12-28",
+    "spread": -3.5,
+    "pe_ttm": 16.0
    }
   },
   {
@@ -35356,10 +35355,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:22:01+08:00",
    "quote": {
-    "close": 508.0,
-    "date": "2026-12-24",
-    "spread": 11.5,
-    "pe_ttm": 28.9
+    "close": 498.0,
+    "date": "2026-12-28",
+    "spread": -10.0,
+    "pe_ttm": 28.4
    }
   },
   {
@@ -35869,10 +35868,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:22:04+08:00",
    "quote": {
-    "close": 59.4,
-    "date": "2026-12-24",
-    "spread": -0.1,
-    "pe_ttm": 5.8
+    "close": 58.2,
+    "date": "2026-12-28",
+    "spread": -1.2,
+    "pe_ttm": 5.7
    }
   },
   {
@@ -36382,10 +36381,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:22:06+08:00",
    "quote": {
-    "close": 183.5,
-    "date": "2026-12-24",
-    "spread": 0.0,
-    "pe_ttm": 17.2
+    "close": 180.5,
+    "date": "2026-12-28",
+    "spread": -3.0,
+    "pe_ttm": 16.9
    }
   },
   {
@@ -36895,10 +36894,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:22:09+08:00",
    "quote": {
-    "close": 162.0,
-    "date": "2026-12-24",
-    "spread": -0.5,
-    "pe_ttm": 20.7
+    "close": 160.5,
+    "date": "2026-12-28",
+    "spread": -1.5,
+    "pe_ttm": 20.6
    }
   },
   {
@@ -37408,10 +37407,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:22:11+08:00",
    "quote": {
-    "close": 3870.0,
-    "date": "2026-12-24",
-    "spread": 25.0,
-    "pe_ttm": 22.5
+    "close": 4060.0,
+    "date": "2026-12-28",
+    "spread": 190.0,
+    "pe_ttm": 23.6
    }
   },
   {
@@ -37921,10 +37920,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:22:14+08:00",
    "quote": {
-    "close": 537.0,
-    "date": "2026-12-24",
-    "spread": 19.0,
-    "pe_ttm": 50.9
+    "close": 525.0,
+    "date": "2026-12-28",
+    "spread": -12.0,
+    "pe_ttm": 49.8
    }
   },
   {
@@ -38434,10 +38433,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:22:16+08:00",
    "quote": {
-    "close": 267.5,
-    "date": "2026-12-24",
-    "spread": 1.0,
-    "pe_ttm": 52.9
+    "close": 258.5,
+    "date": "2026-12-28",
+    "spread": -9.0,
+    "pe_ttm": 51.1
    }
   },
   {
@@ -38947,10 +38946,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:22:18+08:00",
    "quote": {
-    "close": 1590.0,
-    "date": "2026-12-24",
-    "spread": 95.0,
-    "pe_ttm": 21.8
+    "close": 1635.0,
+    "date": "2026-12-28",
+    "spread": 45.0,
+    "pe_ttm": 22.4
    }
   },
   {
@@ -39460,10 +39459,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:22:21+08:00",
    "quote": {
-    "close": 56.3,
-    "date": "2026-12-24",
-    "spread": 0.3,
-    "pe_ttm": 181.6
+    "close": 55.3,
+    "date": "2026-12-28",
+    "spread": -1.0,
+    "pe_ttm": 178.4
    }
   },
   {
@@ -39973,10 +39972,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:22:23+08:00",
    "quote": {
-    "close": 59.0,
-    "date": "2026-12-24",
-    "spread": 0.8,
-    "pe_ttm": 22.4
+    "close": 58.3,
+    "date": "2026-12-28",
+    "spread": -0.7,
+    "pe_ttm": 22.2
    }
   },
   {
@@ -40486,10 +40485,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:22:26+08:00",
    "quote": {
-    "close": 1215.0,
-    "date": "2026-12-24",
-    "spread": 80.0,
-    "pe_ttm": 68.1
+    "close": 1135.0,
+    "date": "2026-12-28",
+    "spread": -80.0,
+    "pe_ttm": 63.6
    }
   },
   {
@@ -40999,10 +40998,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:22:28+08:00",
    "quote": {
-    "close": 50.0,
-    "date": "2026-12-24",
-    "spread": 0.0,
-    "pe_ttm": 29.4
+    "close": 49.65,
+    "date": "2026-12-28",
+    "spread": -0.35,
+    "pe_ttm": 29.2
    }
   },
   {
@@ -41512,10 +41511,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:22:31+08:00",
    "quote": {
-    "close": 76.8,
-    "date": "2026-12-24",
-    "spread": 0.6,
-    "pe_ttm": 12.4
+    "close": 75.9,
+    "date": "2026-12-28",
+    "spread": -0.9,
+    "pe_ttm": 12.3
    }
   },
   {
@@ -42025,10 +42024,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:22:33+08:00",
    "quote": {
-    "close": 118.0,
-    "date": "2026-12-24",
-    "spread": 5.0,
-    "pe_ttm": 13.6
+    "close": 120.5,
+    "date": "2026-12-28",
+    "spread": 2.5,
+    "pe_ttm": 13.9
    }
   },
   {
@@ -42538,10 +42537,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:22:36+08:00",
    "quote": {
-    "close": 59.5,
-    "date": "2026-12-24",
-    "spread": 0.5,
-    "pe_ttm": 12.9
+    "close": 58.2,
+    "date": "2026-12-28",
+    "spread": -1.3,
+    "pe_ttm": 12.7
    }
   },
   {
@@ -43051,10 +43050,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:22:38+08:00",
    "quote": {
-    "close": 17.35,
-    "date": "2026-12-24",
-    "spread": 0.0,
-    "pe_ttm": 578.3
+    "close": 17.15,
+    "date": "2026-12-28",
+    "spread": -0.2,
+    "pe_ttm": 571.7
    }
   },
   {
@@ -43564,10 +43563,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:22:40+08:00",
    "quote": {
-    "close": 132.5,
-    "date": "2026-12-24",
-    "spread": 1.5,
-    "pe_ttm": 12.7
+    "close": 131.5,
+    "date": "2026-12-28",
+    "spread": -1.0,
+    "pe_ttm": 12.6
    }
   },
   {
@@ -44077,10 +44076,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:22:43+08:00",
    "quote": {
-    "close": 338.0,
-    "date": "2026-12-24",
-    "spread": 0.0,
-    "pe_ttm": 3.0
+    "close": 328.0,
+    "date": "2026-12-28",
+    "spread": -10.0,
+    "pe_ttm": 2.9
    }
   },
   {
@@ -44590,10 +44589,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:22:45+08:00",
    "quote": {
-    "close": 10.75,
-    "date": "2026-12-24",
+    "close": 10.7,
+    "date": "2026-12-28",
     "spread": -0.05,
-    "pe_ttm": 32.6
+    "pe_ttm": 32.4
    }
   },
   {
@@ -45103,10 +45102,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:22:48+08:00",
    "quote": {
-    "close": 70.0,
-    "date": "2026-12-24",
-    "spread": 0.3,
-    "pe_ttm": 15.7
+    "close": 69.5,
+    "date": "2026-12-28",
+    "spread": -0.5,
+    "pe_ttm": 15.5
    }
   },
   {
@@ -45616,10 +45615,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:22:51+08:00",
    "quote": {
-    "close": 86.9,
-    "date": "2026-12-24",
-    "spread": -1.7,
-    "pe_ttm": 20.0
+    "close": 84.2,
+    "date": "2026-12-28",
+    "spread": -2.7,
+    "pe_ttm": 19.4
    }
   },
   {
@@ -46129,10 +46128,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:22:53+08:00",
    "quote": {
-    "close": 422.5,
-    "date": "2026-12-24",
-    "spread": 0.5,
-    "pe_ttm": 20.9
+    "close": 413.5,
+    "date": "2026-12-28",
+    "spread": -9.0,
+    "pe_ttm": 20.4
    }
   },
   {
@@ -46642,9 +46641,9 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:22:55+08:00",
    "quote": {
-    "close": 83.1,
-    "date": "2026-12-24",
-    "spread": -0.5,
+    "close": 82.2,
+    "date": "2026-12-28",
+    "spread": -0.9,
     "pe_ttm": 5.7
    }
   },
@@ -47155,10 +47154,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:22:58+08:00",
    "quote": {
-    "close": 79.2,
-    "date": "2026-12-24",
-    "spread": -0.6,
-    "pe_ttm": 9.6
+    "close": 76.7,
+    "date": "2026-12-28",
+    "spread": -2.5,
+    "pe_ttm": 9.3
    }
   },
   {
@@ -47668,10 +47667,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:23:00+08:00",
    "quote": {
-    "close": 1550.0,
-    "date": "2026-12-24",
-    "spread": 25.0,
-    "pe_ttm": 103.0
+    "close": 1505.0,
+    "date": "2026-12-28",
+    "spread": -45.0,
+    "pe_ttm": 100.0
    }
   },
   {
@@ -48182,8 +48181,8 @@ window.SEED_DATA = {
    "fetched_at": "2026-12-28T02:23:02+08:00",
    "quote": {
     "close": 101.0,
-    "date": "2026-12-24",
-    "spread": -1.0,
+    "date": "2026-12-28",
+    "spread": 0.0,
     "pe_ttm": 24.2
    }
   },
@@ -48694,10 +48693,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:23:05+08:00",
    "quote": {
-    "close": 9650.0,
-    "date": "2026-12-24",
-    "spread": -970.0,
-    "pe_ttm": 59.8
+    "close": 9605.0,
+    "date": "2026-12-28",
+    "spread": -45.0,
+    "pe_ttm": 59.5
    }
   },
   {
@@ -49207,10 +49206,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:23:07+08:00",
    "quote": {
-    "close": 68.2,
-    "date": "2026-12-24",
-    "spread": 0.3,
-    "pe_ttm": 42.6
+    "close": 67.0,
+    "date": "2026-12-28",
+    "spread": -1.2,
+    "pe_ttm": 41.9
    }
   },
   {
@@ -49720,10 +49719,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:23:10+08:00",
    "quote": {
-    "close": 146.0,
-    "date": "2026-12-24",
+    "close": 148.5,
+    "date": "2026-12-28",
     "spread": 2.5,
-    "pe_ttm": 15.8
+    "pe_ttm": 16.1
    }
   },
   {
@@ -50233,10 +50232,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:23:12+08:00",
    "quote": {
-    "close": 278.5,
-    "date": "2026-12-24",
-    "spread": -3.5,
-    "pe_ttm": 22.9
+    "close": 262.0,
+    "date": "2026-12-28",
+    "spread": -16.5,
+    "pe_ttm": 21.5
    }
   },
   {
@@ -50746,10 +50745,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:23:15+08:00",
    "quote": {
-    "close": 563.0,
-    "date": "2026-12-24",
-    "spread": -1.0,
-    "pe_ttm": 13.8
+    "close": 568.0,
+    "date": "2026-12-28",
+    "spread": 5.0,
+    "pe_ttm": 13.9
    }
   },
   {
@@ -51259,9 +51258,9 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:23:17+08:00",
    "quote": {
-    "close": 153.5,
-    "date": "2026-12-24",
-    "spread": 1.0,
+    "close": 153.0,
+    "date": "2026-12-28",
+    "spread": -0.5,
     "pe_ttm": 11.5
    }
   },
@@ -51772,10 +51771,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:23:19+08:00",
    "quote": {
-    "close": 149.0,
-    "date": "2026-12-24",
-    "spread": 2.5,
-    "pe_ttm": 18.1
+    "close": 152.5,
+    "date": "2026-12-28",
+    "spread": 3.5,
+    "pe_ttm": 18.5
    }
   },
   {
@@ -52285,10 +52284,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:23:22+08:00",
    "quote": {
-    "close": 76.6,
-    "date": "2026-12-24",
-    "spread": -0.3,
-    "pe_ttm": 14.8
+    "close": 76.0,
+    "date": "2026-12-28",
+    "spread": -0.6,
+    "pe_ttm": 14.6
    }
   },
   {
@@ -52798,10 +52797,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:23:24+08:00",
    "quote": {
-    "close": 905.0,
-    "date": "2026-12-24",
-    "spread": 6.0,
-    "pe_ttm": 12.2
+    "close": 927.0,
+    "date": "2026-12-28",
+    "spread": 22.0,
+    "pe_ttm": 12.5
    }
   },
   {
@@ -53311,10 +53310,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:23:27+08:00",
    "quote": {
-    "close": 130.5,
-    "date": "2026-12-24",
-    "spread": 0.5,
-    "pe_ttm": 13.5
+    "close": 126.5,
+    "date": "2026-12-28",
+    "spread": -4.0,
+    "pe_ttm": 13.1
    }
   },
   {
@@ -53824,10 +53823,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:23:29+08:00",
    "quote": {
-    "close": 320.5,
-    "date": "2026-12-24",
-    "spread": -2.0,
-    "pe_ttm": 30.6
+    "close": 308.0,
+    "date": "2026-12-28",
+    "spread": -12.5,
+    "pe_ttm": 29.4
    }
   },
   {
@@ -54337,9 +54336,9 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:23:32+08:00",
    "quote": {
-    "close": 121.5,
-    "date": "2026-12-24",
-    "spread": 4.0,
+    "close": 112.5,
+    "date": "2026-12-28",
+    "spread": -9.0,
     "pe_ttm_label": "本益比為負"
    }
   },
@@ -54850,10 +54849,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:23:34+08:00",
    "quote": {
-    "close": 214.5,
-    "date": "2026-12-24",
-    "spread": 16.5,
-    "pe_ttm": 8.8
+    "close": 224.0,
+    "date": "2026-12-28",
+    "spread": 9.5,
+    "pe_ttm": 9.2
    }
   },
   {
@@ -55363,10 +55362,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:23:37+08:00",
    "quote": {
-    "close": 145.0,
-    "date": "2026-12-24",
-    "spread": 5.0,
-    "pe_ttm": 15.6
+    "close": 139.5,
+    "date": "2026-12-28",
+    "spread": -5.5,
+    "pe_ttm": 15.0
    }
   },
   {
@@ -55876,10 +55875,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:23:39+08:00",
    "quote": {
-    "close": 650.0,
-    "date": "2026-12-24",
-    "spread": -5.0,
-    "pe_ttm": 19.1
+    "close": 662.0,
+    "date": "2026-12-28",
+    "spread": 12.0,
+    "pe_ttm": 19.4
    }
   },
   {
@@ -56389,10 +56388,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:23:41+08:00",
    "quote": {
-    "close": 188.5,
-    "date": "2026-12-24",
-    "spread": 12.5,
-    "pe_ttm": 58.7
+    "close": 193.0,
+    "date": "2026-12-28",
+    "spread": 4.5,
+    "pe_ttm": 60.1
    }
   },
   {
@@ -56902,9 +56901,9 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:23:44+08:00",
    "quote": {
-    "close": 186.0,
-    "date": "2026-12-24",
-    "spread": -1.0,
+    "close": 180.0,
+    "date": "2026-12-28",
+    "spread": -6.0,
     "pe_ttm": 2.7
    }
   },
@@ -57415,10 +57414,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:23:46+08:00",
    "quote": {
-    "close": 69.8,
-    "date": "2026-12-24",
-    "spread": 0.2,
-    "pe_ttm": 31.9
+    "close": 68.3,
+    "date": "2026-12-28",
+    "spread": -1.5,
+    "pe_ttm": 31.2
    }
   },
   {
@@ -57928,10 +57927,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:23:49+08:00",
    "quote": {
-    "close": 611.0,
-    "date": "2026-12-24",
-    "spread": 21.0,
-    "pe_ttm": 37.3
+    "close": 610.0,
+    "date": "2026-12-28",
+    "spread": -1.0,
+    "pe_ttm": 37.2
    }
   },
   {
@@ -58441,10 +58440,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:23:51+08:00",
    "quote": {
-    "close": 52.8,
-    "date": "2026-12-24",
-    "spread": -1.4,
-    "pe_ttm": 82.5
+    "close": 52.5,
+    "date": "2026-12-28",
+    "spread": -0.3,
+    "pe_ttm": 82.0
    }
   },
   {
@@ -58954,8 +58953,8 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:23:53+08:00",
    "quote": {
-    "close": 256.0,
-    "date": "2026-12-24",
+    "close": 255.5,
+    "date": "2026-12-28",
     "spread": -0.5,
     "pe_ttm": 7.0
    }
@@ -59467,10 +59466,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:23:56+08:00",
    "quote": {
-    "close": 139.5,
-    "date": "2026-12-24",
-    "spread": 0.5,
-    "pe_ttm": 15.2
+    "close": 141.0,
+    "date": "2026-12-28",
+    "spread": 1.5,
+    "pe_ttm": 15.3
    }
   },
   {
@@ -59981,7 +59980,7 @@ window.SEED_DATA = {
    "fetched_at": "2026-12-28T02:23:58+08:00",
    "quote": {
     "close": 113.0,
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "spread": 0.0,
     "pe_ttm": 20.6
    }
@@ -60493,10 +60492,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:24:01+08:00",
    "quote": {
-    "close": 5525.0,
-    "date": "2026-12-24",
-    "spread": 305.0,
-    "pe_ttm": 20.4
+    "close": 5870.0,
+    "date": "2026-12-28",
+    "spread": 345.0,
+    "pe_ttm": 21.7
    }
   },
   {
@@ -61006,10 +61005,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:24:03+08:00",
    "quote": {
-    "close": 248.5,
-    "date": "2026-12-24",
-    "spread": 8.5,
-    "pe_ttm": 35.3
+    "close": 242.0,
+    "date": "2026-12-28",
+    "spread": -6.5,
+    "pe_ttm": 34.4
    }
   },
   {
@@ -61519,10 +61518,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:24:05+08:00",
    "quote": {
-    "close": 1100.0,
-    "date": "2026-12-24",
-    "spread": 15.0,
-    "pe_ttm": 18.3
+    "close": 1085.0,
+    "date": "2026-12-28",
+    "spread": -15.0,
+    "pe_ttm": 18.1
    }
   },
   {
@@ -62032,10 +62031,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:24:08+08:00",
    "quote": {
-    "close": 1440.0,
-    "date": "2026-12-24",
-    "spread": -5.0,
-    "pe_ttm": 62.7
+    "close": 1445.0,
+    "date": "2026-12-28",
+    "spread": 5.0,
+    "pe_ttm": 62.9
    }
   },
   {
@@ -62545,10 +62544,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:24:10+08:00",
    "quote": {
-    "close": 47.35,
-    "date": "2026-12-24",
-    "spread": 2.25,
-    "pe_ttm": 15.8
+    "close": 47.45,
+    "date": "2026-12-28",
+    "spread": 0.1,
+    "pe_ttm": 15.9
    }
   },
   {
@@ -63058,10 +63057,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:24:13+08:00",
    "quote": {
-    "close": 132.0,
-    "date": "2026-12-24",
-    "spread": 3.5,
-    "pe_ttm": 24.2
+    "close": 126.0,
+    "date": "2026-12-28",
+    "spread": -6.0,
+    "pe_ttm": 23.1
    }
   },
   {
@@ -63572,8 +63571,8 @@ window.SEED_DATA = {
    "fetched_at": "2026-12-28T02:24:15+08:00",
    "quote": {
     "close": 117.5,
-    "date": "2026-12-24",
-    "spread": 2.5,
+    "date": "2026-12-28",
+    "spread": 0.0,
     "pe_ttm": 71.6
    }
   },
@@ -64084,10 +64083,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:24:18+08:00",
    "quote": {
-    "close": 83.3,
-    "date": "2026-12-24",
-    "spread": 0.0,
-    "pe_ttm": 18.8
+    "close": 84.2,
+    "date": "2026-12-28",
+    "spread": 0.9,
+    "pe_ttm": 19.0
    }
   },
   {
@@ -64597,9 +64596,9 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:24:20+08:00",
    "quote": {
-    "close": 45.6,
-    "date": "2026-12-24",
-    "spread": -0.1,
+    "close": 45.9,
+    "date": "2026-12-28",
+    "spread": 0.3,
     "pe_ttm": 9.3
    }
   },
@@ -65110,10 +65109,10 @@ window.SEED_DATA = {
    },
    "fetched_at": "2026-12-28T02:24:23+08:00",
    "quote": {
-    "close": 54.8,
-    "date": "2026-12-24",
-    "spread": 0.9,
-    "pe_ttm": 13.0
+    "close": 54.2,
+    "date": "2026-12-28",
+    "spread": -0.6,
+    "pe_ttm": 12.9
    }
   },
   {
@@ -65621,11 +65620,11 @@ window.SEED_DATA = {
      76451642000
     ]
    },
-   "fetched_at": "2026-12-27T20:34:49+08:00",
+   "fetched_at": "2026-12-28T23:26:54+08:00",
    "quote": {
-    "close": 26.0,
-    "date": "2026-12-24",
-    "spread": 0.05,
+    "close": 25.9,
+    "date": "2026-12-28",
+    "spread": -0.1,
     "pe_ttm": 12.3
    }
   },
@@ -66134,12 +66133,12 @@ window.SEED_DATA = {
      1428449000
     ]
    },
-   "fetched_at": "2026-12-27T20:34:53+08:00",
+   "fetched_at": "2026-12-28T23:26:57+08:00",
    "quote": {
-    "close": 186.0,
-    "date": "2026-12-24",
-    "spread": 5.0,
-    "pe_ttm": 167.6
+    "close": 184.0,
+    "date": "2026-12-28",
+    "spread": -2.0,
+    "pe_ttm": 165.8
    }
   },
   {
@@ -66647,11 +66646,11 @@ window.SEED_DATA = {
      684879000
     ]
    },
-   "fetched_at": "2026-12-27T20:34:56+08:00",
+   "fetched_at": "2026-12-28T23:26:59+08:00",
    "quote": {
-    "close": 43.45,
-    "date": "2026-12-24",
-    "spread": -0.2,
+    "close": 43.15,
+    "date": "2026-12-28",
+    "spread": -0.3,
     "pe_ttm_label": "本益比為負"
    }
   },
@@ -67160,12 +67159,12 @@ window.SEED_DATA = {
      97277000
     ]
    },
-   "fetched_at": "2026-12-27T20:35:00+08:00",
+   "fetched_at": "2026-12-28T23:27:02+08:00",
    "quote": {
-    "close": 31.1,
-    "date": "2026-12-24",
-    "spread": -0.15,
-    "pe_ttm": 40.9
+    "close": 30.85,
+    "date": "2026-12-28",
+    "spread": -0.25,
+    "pe_ttm": 40.6
    }
   },
   {
@@ -67673,10 +67672,10 @@ window.SEED_DATA = {
      1441192000
     ]
    },
-   "fetched_at": "2026-12-27T20:35:03+08:00",
+   "fetched_at": "2026-12-28T23:27:04+08:00",
    "quote": {
     "close": 105.5,
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "spread": 0.0,
     "pe_ttm": 18.9
    }
@@ -68186,12 +68185,12 @@ window.SEED_DATA = {
      3374277000
     ]
    },
-   "fetched_at": "2026-12-27T20:35:07+08:00",
+   "fetched_at": "2026-12-28T23:27:07+08:00",
    "quote": {
-    "close": 1770.0,
-    "date": "2026-12-24",
-    "spread": -5.0,
-    "pe_ttm": 22.5
+    "close": 1725.0,
+    "date": "2026-12-28",
+    "spread": -45.0,
+    "pe_ttm": 21.9
    }
   },
   {
@@ -68699,12 +68698,12 @@ window.SEED_DATA = {
      429071000
     ]
    },
-   "fetched_at": "2026-12-27T20:35:11+08:00",
+   "fetched_at": "2026-12-28T23:27:10+08:00",
    "quote": {
-    "close": 105.5,
-    "date": "2026-12-24",
-    "spread": -2.0,
-    "pe_ttm": 12.2
+    "close": 97.5,
+    "date": "2026-12-28",
+    "spread": -8.0,
+    "pe_ttm": 11.2
    }
   },
   {
@@ -69212,11 +69211,11 @@ window.SEED_DATA = {
      319634000
     ]
    },
-   "fetched_at": "2026-12-27T20:35:14+08:00",
+   "fetched_at": "2026-12-28T23:27:13+08:00",
    "quote": {
-    "close": 78.7,
-    "date": "2026-12-24",
-    "spread": 0.5,
+    "close": 78.0,
+    "date": "2026-12-28",
+    "spread": -0.7,
     "pe_ttm_label": "本益比為負"
    }
   },
@@ -69725,12 +69724,12 @@ window.SEED_DATA = {
      1083998000
     ]
    },
-   "fetched_at": "2026-12-27T20:35:17+08:00",
+   "fetched_at": "2026-12-28T23:27:15+08:00",
    "quote": {
-    "close": 343.0,
-    "date": "2026-12-24",
-    "spread": 5.0,
-    "pe_ttm": 15.5
+    "close": 339.0,
+    "date": "2026-12-28",
+    "spread": -4.0,
+    "pe_ttm": 15.3
    }
   },
   {
@@ -70238,18 +70237,18 @@ window.SEED_DATA = {
      15486417000
     ]
    },
-   "fetched_at": "2026-12-27T20:35:20+08:00",
+   "fetched_at": "2026-12-28T23:27:17+08:00",
    "quote": {
-    "close": 29.0,
-    "date": "2026-12-24",
-    "spread": 0.2,
-    "pe_ttm": 6.0
+    "close": 28.35,
+    "date": "2026-12-28",
+    "spread": -0.65,
+    "pe_ttm": 5.8
    }
   },
   {
    "id": "6139",
    "name": "亞翔",
-   "industry": "其他電子業",
+   "industry": "電子工業",
    "theme": "無塵室工程",
    "has_contract_liab": true,
    "quarters": [
@@ -70751,18 +70750,18 @@ window.SEED_DATA = {
      10425580000
     ]
    },
-   "fetched_at": "2026-12-27T20:35:24+08:00",
+   "fetched_at": "2026-12-28T23:27:20+08:00",
    "quote": {
-    "close": 592.0,
-    "date": "2026-12-24",
-    "spread": 14.0,
-    "pe_ttm": 10.9
+    "close": 599.0,
+    "date": "2026-12-28",
+    "spread": 7.0,
+    "pe_ttm": 11.0
    }
   },
   {
    "id": "6451",
    "name": "訊芯-KY",
-   "industry": "電子工業",
+   "industry": "半導體業",
    "theme": "封測",
    "has_contract_liab": true,
    "quarters": [
@@ -71264,18 +71263,18 @@ window.SEED_DATA = {
      971784000
     ]
    },
-   "fetched_at": "2026-12-27T20:35:27+08:00",
+   "fetched_at": "2026-12-28T23:27:22+08:00",
    "quote": {
-    "close": 182.0,
-    "date": "2026-12-24",
-    "spread": -3.0,
-    "pe_ttm": 1011.1
+    "close": 178.0,
+    "date": "2026-12-28",
+    "spread": -4.0,
+    "pe_ttm": 988.9
    }
   },
   {
    "id": "6449",
    "name": "鈺邦",
-   "industry": "電子零組件業",
+   "industry": "電子工業",
    "theme": "被動元件",
    "has_contract_liab": false,
    "quarters": [
@@ -71777,12 +71776,12 @@ window.SEED_DATA = {
      374278000
     ]
    },
-   "fetched_at": "2026-12-27T20:35:30+08:00",
+   "fetched_at": "2026-12-28T23:27:25+08:00",
    "quote": {
-    "close": 110.0,
-    "date": "2026-12-24",
-    "spread": 1.5,
-    "pe_ttm": 11.0
+    "close": 109.0,
+    "date": "2026-12-28",
+    "spread": -1.0,
+    "pe_ttm": 10.9
    }
   },
   {
@@ -72290,11 +72289,11 @@ window.SEED_DATA = {
      147038841000
     ]
    },
-   "fetched_at": "2026-12-27T20:35:33+08:00",
+   "fetched_at": "2026-12-28T23:27:27+08:00",
    "quote": {
-    "close": 94.7,
-    "date": "2026-12-24",
-    "spread": 7.2,
+    "close": 95.3,
+    "date": "2026-12-28",
+    "spread": 0.6,
     "pe_ttm": 5.9
    }
   },
@@ -72803,12 +72802,12 @@ window.SEED_DATA = {
      552410000
     ]
    },
-   "fetched_at": "2026-12-27T20:35:36+08:00",
+   "fetched_at": "2026-12-28T23:27:30+08:00",
    "quote": {
-    "close": 127.5,
-    "date": "2026-12-24",
-    "spread": 0.5,
-    "pe_ttm": 16.3
+    "close": 133.0,
+    "date": "2026-12-28",
+    "spread": 5.5,
+    "pe_ttm": 17.1
    }
   },
   {
@@ -73316,12 +73315,12 @@ window.SEED_DATA = {
      22049652000
     ]
    },
-   "fetched_at": "2026-12-27T20:35:39+08:00",
+   "fetched_at": "2026-12-28T23:27:32+08:00",
    "quote": {
-    "close": 20.95,
-    "date": "2026-12-24",
-    "spread": -0.1,
-    "pe_ttm": 8.7
+    "close": 20.75,
+    "date": "2026-12-28",
+    "spread": -0.2,
+    "pe_ttm": 8.6
    }
   },
   {
@@ -73829,18 +73828,18 @@ window.SEED_DATA = {
      543721000
     ]
    },
-   "fetched_at": "2026-12-27T20:35:42+08:00",
+   "fetched_at": "2026-12-28T23:27:34+08:00",
    "quote": {
-    "close": 128.5,
-    "date": "2026-12-24",
-    "spread": 1.0,
+    "close": 128.0,
+    "date": "2026-12-28",
+    "spread": -0.5,
     "pe_ttm": 20.3
    }
   },
   {
    "id": "6271",
    "name": "同欣電",
-   "industry": "半導體業",
+   "industry": "電子工業",
    "theme": "封測",
    "has_contract_liab": true,
    "quarters": [
@@ -74342,12 +74341,12 @@ window.SEED_DATA = {
      1224437000
     ]
    },
-   "fetched_at": "2026-12-27T20:35:45+08:00",
+   "fetched_at": "2026-12-28T23:27:37+08:00",
    "quote": {
-    "close": 202.0,
-    "date": "2026-12-24",
-    "spread": -2.5,
-    "pe_ttm": 19.7
+    "close": 196.0,
+    "date": "2026-12-28",
+    "spread": -6.0,
+    "pe_ttm": 19.2
    }
   },
   {
@@ -74855,18 +74854,18 @@ window.SEED_DATA = {
      862617000
     ]
    },
-   "fetched_at": "2026-12-27T20:35:48+08:00",
+   "fetched_at": "2026-12-28T23:27:39+08:00",
    "quote": {
-    "close": 291.0,
-    "date": "2026-12-24",
-    "spread": 3.0,
-    "pe_ttm": 48.3
+    "close": 285.5,
+    "date": "2026-12-28",
+    "spread": -5.5,
+    "pe_ttm": 47.3
    }
   },
   {
    "id": "6155",
    "name": "鈞寶",
-   "industry": "電子工業",
+   "industry": "電子零組件業",
    "theme": "被動元件",
    "has_contract_liab": true,
    "quarters": [
@@ -75368,12 +75367,12 @@ window.SEED_DATA = {
      71084000
     ]
    },
-   "fetched_at": "2026-12-27T20:35:52+08:00",
+   "fetched_at": "2026-12-28T23:27:41+08:00",
    "quote": {
-    "close": 37.6,
-    "date": "2026-12-24",
-    "spread": -0.2,
-    "pe_ttm": 25.9
+    "close": 37.15,
+    "date": "2026-12-28",
+    "spread": -0.45,
+    "pe_ttm": 25.6
    }
   },
   {
@@ -75881,12 +75880,12 @@ window.SEED_DATA = {
      11694465000
     ]
    },
-   "fetched_at": "2026-12-27T20:35:55+08:00",
+   "fetched_at": "2026-12-28T23:27:44+08:00",
    "quote": {
-    "close": 807.0,
-    "date": "2026-12-24",
-    "spread": -6.0,
-    "pe_ttm": 40.8
+    "close": 806.0,
+    "date": "2026-12-28",
+    "spread": -1.0,
+    "pe_ttm": 40.7
    }
   },
   {
@@ -76394,12 +76393,12 @@ window.SEED_DATA = {
      5035382000
     ]
    },
-   "fetched_at": "2026-12-27T20:35:58+08:00",
+   "fetched_at": "2026-12-28T23:27:46+08:00",
    "quote": {
-    "close": 524.0,
-    "date": "2026-12-24",
+    "close": 532.0,
+    "date": "2026-12-28",
     "spread": 8.0,
-    "pe_ttm": 26.7
+    "pe_ttm": 27.1
    }
   },
   {
@@ -76907,11 +76906,11 @@ window.SEED_DATA = {
      54445545000
     ]
    },
-   "fetched_at": "2026-12-27T20:36:01+08:00",
+   "fetched_at": "2026-12-28T23:27:49+08:00",
    "quote": {
-    "close": 77.0,
-    "date": "2026-12-24",
-    "spread": 0.0,
+    "close": 76.9,
+    "date": "2026-12-28",
+    "spread": -0.1,
     "pe_ttm": 18.2
    }
   },
@@ -77420,12 +77419,12 @@ window.SEED_DATA = {
      1160993000
     ]
    },
-   "fetched_at": "2026-12-27T20:36:05+08:00",
+   "fetched_at": "2026-12-28T23:27:51+08:00",
    "quote": {
-    "close": 53.1,
-    "date": "2026-12-24",
-    "spread": 3.4,
-    "pe_ttm": 31.1
+    "close": 47.8,
+    "date": "2026-12-28",
+    "spread": -5.3,
+    "pe_ttm": 28.0
    }
   },
   {
@@ -77933,11 +77932,11 @@ window.SEED_DATA = {
      7009083000
     ]
    },
-   "fetched_at": "2026-12-27T20:36:08+08:00",
+   "fetched_at": "2026-12-28T23:27:54+08:00",
    "quote": {
-    "close": 48.4,
-    "date": "2026-12-24",
-    "spread": 0.4,
+    "close": 48.7,
+    "date": "2026-12-28",
+    "spread": 0.3,
     "pe_ttm": 5.5
    }
   },
@@ -78446,11 +78445,11 @@ window.SEED_DATA = {
      4025067000
     ]
    },
-   "fetched_at": "2026-12-27T20:36:11+08:00",
+   "fetched_at": "2026-12-28T23:27:57+08:00",
    "quote": {
-    "close": 159.5,
-    "date": "2026-12-24",
-    "spread": 8.0,
+    "close": 149.0,
+    "date": "2026-12-28",
+    "spread": -10.5,
     "pe_ttm_label": "本益比為負"
    }
   },
@@ -78959,12 +78958,12 @@ window.SEED_DATA = {
      976706000
     ]
    },
-   "fetched_at": "2026-12-27T20:36:14+08:00",
+   "fetched_at": "2026-12-28T23:27:59+08:00",
    "quote": {
-    "close": 164.0,
-    "date": "2026-12-24",
-    "spread": 2.0,
-    "pe_ttm": 14.9
+    "close": 162.0,
+    "date": "2026-12-28",
+    "spread": -2.0,
+    "pe_ttm": 14.7
    }
   },
   {
@@ -79472,12 +79471,12 @@ window.SEED_DATA = {
      3631696000
     ]
    },
-   "fetched_at": "2026-12-27T20:36:17+08:00",
+   "fetched_at": "2026-12-28T23:28:02+08:00",
    "quote": {
-    "close": 172.0,
-    "date": "2026-12-24",
-    "spread": 4.0,
-    "pe_ttm": 22.8
+    "close": 170.5,
+    "date": "2026-12-28",
+    "spread": -1.5,
+    "pe_ttm": 22.6
    }
   },
   {
@@ -79985,12 +79984,12 @@ window.SEED_DATA = {
      1406361000
     ]
    },
-   "fetched_at": "2026-12-27T20:36:20+08:00",
+   "fetched_at": "2026-12-28T23:28:04+08:00",
    "quote": {
-    "close": 83.7,
-    "date": "2026-12-24",
-    "spread": 0.2,
-    "pe_ttm": 17.9
+    "close": 84.3,
+    "date": "2026-12-28",
+    "spread": 0.6,
+    "pe_ttm": 18.1
    }
   },
   {
@@ -80498,18 +80497,18 @@ window.SEED_DATA = {
      2117058000
     ]
    },
-   "fetched_at": "2026-12-27T20:36:23+08:00",
+   "fetched_at": "2026-12-28T23:28:06+08:00",
    "quote": {
-    "close": 89.2,
-    "date": "2026-12-24",
-    "spread": 0.7,
-    "pe_ttm": 13.6
+    "close": 89.3,
+    "date": "2026-12-28",
+    "spread": 0.1,
+    "pe_ttm": 13.7
    }
   },
   {
    "id": "6515",
    "name": "穎崴",
-   "industry": "半導體業",
+   "industry": "電子工業",
    "theme": "半導體設備/測試",
    "has_contract_liab": true,
    "quarters": [
@@ -81011,12 +81010,12 @@ window.SEED_DATA = {
      1174803000
     ]
    },
-   "fetched_at": "2026-12-27T20:36:26+08:00",
+   "fetched_at": "2026-12-28T23:28:09+08:00",
    "quote": {
-    "close": 2640.0,
-    "date": "2026-12-24",
-    "spread": -25.0,
-    "pe_ttm": 32.9
+    "close": 2650.0,
+    "date": "2026-12-28",
+    "spread": 10.0,
+    "pe_ttm": 33.0
    }
   },
   {
@@ -81524,11 +81523,11 @@ window.SEED_DATA = {
      8469343000
     ]
    },
-   "fetched_at": "2026-12-27T20:36:30+08:00",
+   "fetched_at": "2026-12-28T23:28:11+08:00",
    "quote": {
-    "close": 94.1,
-    "date": "2026-12-24",
-    "spread": 0.7,
+    "close": 93.5,
+    "date": "2026-12-28",
+    "spread": -0.6,
     "pe_ttm": 8.1
    }
   },
@@ -82037,11 +82036,11 @@ window.SEED_DATA = {
      3911426000
     ]
    },
-   "fetched_at": "2026-12-27T20:36:33+08:00",
+   "fetched_at": "2026-12-28T23:28:14+08:00",
    "quote": {
-    "close": 297.5,
-    "date": "2026-12-24",
-    "spread": 6.0,
+    "close": 298.0,
+    "date": "2026-12-28",
+    "spread": 0.5,
     "pe_ttm": 4.2
    }
   },
@@ -82550,11 +82549,11 @@ window.SEED_DATA = {
      21170292000
     ]
    },
-   "fetched_at": "2026-12-27T20:36:36+08:00",
+   "fetched_at": "2026-12-28T23:28:16+08:00",
    "quote": {
-    "close": 60.4,
-    "date": "2026-12-24",
-    "spread": 0.2,
+    "close": 59.9,
+    "date": "2026-12-28",
+    "spread": -0.5,
     "pe_ttm": 7.5
    }
   },
@@ -83063,12 +83062,12 @@ window.SEED_DATA = {
      1289447000
     ]
    },
-   "fetched_at": "2026-12-27T20:36:39+08:00",
+   "fetched_at": "2026-12-28T23:28:19+08:00",
    "quote": {
-    "close": 312.5,
-    "date": "2026-12-24",
-    "spread": 10.5,
-    "pe_ttm": 25.9
+    "close": 307.0,
+    "date": "2026-12-28",
+    "spread": -5.5,
+    "pe_ttm": 25.4
    }
   },
   {
@@ -83576,12 +83575,12 @@ window.SEED_DATA = {
      33668810000
     ]
    },
-   "fetched_at": "2026-12-27T20:36:43+08:00",
+   "fetched_at": "2026-12-28T23:28:21+08:00",
    "quote": {
-    "close": 60.1,
-    "date": "2026-12-24",
-    "spread": 0.7,
-    "pe_ttm": 20.2
+    "close": 59.6,
+    "date": "2026-12-28",
+    "spread": -0.5,
+    "pe_ttm": 20.0
    }
   },
   {
@@ -84089,12 +84088,12 @@ window.SEED_DATA = {
      3715844000
     ]
    },
-   "fetched_at": "2026-12-27T20:36:46+08:00",
+   "fetched_at": "2026-12-28T23:28:24+08:00",
    "quote": {
-    "close": 1030.0,
-    "date": "2026-12-24",
-    "spread": 25.0,
-    "pe_ttm": 18.5
+    "close": 1015.0,
+    "date": "2026-12-28",
+    "spread": -15.0,
+    "pe_ttm": 18.2
    }
   },
   {
@@ -84602,12 +84601,12 @@ window.SEED_DATA = {
      30567959000
     ]
    },
-   "fetched_at": "2026-12-27T20:36:49+08:00",
+   "fetched_at": "2026-12-28T23:28:26+08:00",
    "quote": {
-    "close": 28.75,
-    "date": "2026-12-24",
-    "spread": 0.05,
-    "pe_ttm": 14.2
+    "close": 29.2,
+    "date": "2026-12-28",
+    "spread": 0.45,
+    "pe_ttm": 14.5
    }
   },
   {
@@ -85115,12 +85114,12 @@ window.SEED_DATA = {
      272557000
     ]
    },
-   "fetched_at": "2026-12-27T20:36:52+08:00",
+   "fetched_at": "2026-12-28T23:28:29+08:00",
    "quote": {
-    "close": 651.0,
-    "date": "2026-12-24",
-    "spread": -1.0,
-    "pe_ttm": 27.7
+    "close": 628.0,
+    "date": "2026-12-28",
+    "spread": -23.0,
+    "pe_ttm": 26.7
    }
   },
   {
@@ -85628,11 +85627,11 @@ window.SEED_DATA = {
      36860293000
     ]
    },
-   "fetched_at": "2026-12-27T20:36:55+08:00",
+   "fetched_at": "2026-12-28T23:28:31+08:00",
    "quote": {
-    "close": 79.2,
-    "date": "2026-12-24",
-    "spread": 1.1,
+    "close": 79.1,
+    "date": "2026-12-28",
+    "spread": -0.1,
     "pe_ttm": 3.8
    }
   },
@@ -86141,12 +86140,12 @@ window.SEED_DATA = {
      252118000
     ]
    },
-   "fetched_at": "2026-12-27T20:36:59+08:00",
+   "fetched_at": "2026-12-28T23:28:34+08:00",
    "quote": {
-    "close": 70.2,
-    "date": "2026-12-24",
-    "spread": -0.3,
-    "pe_ttm": 25.4
+    "close": 69.4,
+    "date": "2026-12-28",
+    "spread": -0.8,
+    "pe_ttm": 25.1
    }
   },
   {
@@ -86654,12 +86653,12 @@ window.SEED_DATA = {
      18759355000
     ]
    },
-   "fetched_at": "2026-12-27T20:37:02+08:00",
+   "fetched_at": "2026-12-28T23:28:36+08:00",
    "quote": {
-    "close": 128.0,
-    "date": "2026-12-24",
-    "spread": -0.5,
-    "pe_ttm": 9.0
+    "close": 124.5,
+    "date": "2026-12-28",
+    "spread": -3.5,
+    "pe_ttm": 8.7
    }
   },
   {
@@ -87167,12 +87166,12 @@ window.SEED_DATA = {
      379344000
     ]
    },
-   "fetched_at": "2026-12-27T20:37:05+08:00",
+   "fetched_at": "2026-12-28T23:28:39+08:00",
    "quote": {
-    "close": 3670.0,
-    "date": "2026-12-24",
-    "spread": -115.0,
-    "pe_ttm": 115.2
+    "close": 3825.0,
+    "date": "2026-12-28",
+    "spread": 155.0,
+    "pe_ttm": 120.1
    }
   },
   {
@@ -87680,11 +87679,11 @@ window.SEED_DATA = {
      188103000
     ]
    },
-   "fetched_at": "2026-12-27T20:37:08+08:00",
+   "fetched_at": "2026-12-28T23:28:41+08:00",
    "quote": {
-    "close": 28.8,
-    "date": "2026-12-24",
-    "spread": -0.4,
+    "close": 28.7,
+    "date": "2026-12-28",
+    "spread": -0.1,
     "pe_ttm_label": "本益比為負"
    }
   },
@@ -88193,11 +88192,11 @@ window.SEED_DATA = {
      2518810000
     ]
    },
-   "fetched_at": "2026-12-27T20:37:11+08:00",
+   "fetched_at": "2026-12-28T23:28:44+08:00",
    "quote": {
-    "close": 428.0,
-    "date": "2026-12-24",
-    "spread": 8.0,
+    "close": 427.0,
+    "date": "2026-12-28",
+    "spread": -1.0,
     "pe_ttm": 11.1
    }
   },
@@ -88706,12 +88705,12 @@ window.SEED_DATA = {
      2902272000
     ]
    },
-   "fetched_at": "2026-12-27T20:37:15+08:00",
+   "fetched_at": "2026-12-28T23:28:46+08:00",
    "quote": {
-    "close": 394.5,
-    "date": "2026-12-24",
-    "spread": 15.5,
-    "pe_ttm": 44.7
+    "close": 384.5,
+    "date": "2026-12-28",
+    "spread": -10.0,
+    "pe_ttm": 43.6
    }
   },
   {
@@ -89219,12 +89218,12 @@ window.SEED_DATA = {
      1727580000
     ]
    },
-   "fetched_at": "2026-12-27T20:37:18+08:00",
+   "fetched_at": "2026-12-28T23:28:49+08:00",
    "quote": {
-    "close": 1200.0,
-    "date": "2026-12-24",
-    "spread": 75.0,
-    "pe_ttm": 21.9
+    "close": 1215.0,
+    "date": "2026-12-28",
+    "spread": 15.0,
+    "pe_ttm": 22.2
    }
   },
   {
@@ -89732,12 +89731,12 @@ window.SEED_DATA = {
      31101128000
     ]
    },
-   "fetched_at": "2026-12-27T20:37:21+08:00",
+   "fetched_at": "2026-12-28T23:28:51+08:00",
    "quote": {
-    "close": 201.5,
-    "date": "2026-12-24",
-    "spread": 1.5,
-    "pe_ttm": 18.1
+    "close": 200.5,
+    "date": "2026-12-28",
+    "spread": -1.0,
+    "pe_ttm": 18.0
    }
   },
   {
@@ -90245,10 +90244,10 @@ window.SEED_DATA = {
      140456000
     ]
    },
-   "fetched_at": "2026-12-27T20:37:25+08:00",
+   "fetched_at": "2026-12-28T23:28:54+08:00",
    "quote": {
-    "close": 109.5,
-    "date": "2026-12-24",
+    "close": 107.5,
+    "date": "2026-12-28",
     "spread": -2.0,
     "pe_ttm_label": "本益比為負"
    }
@@ -90758,12 +90757,12 @@ window.SEED_DATA = {
      838493000
     ]
    },
-   "fetched_at": "2026-12-27T20:37:28+08:00",
+   "fetched_at": "2026-12-28T23:28:56+08:00",
    "quote": {
-    "close": 193.5,
-    "date": "2026-12-24",
-    "spread": 2.5,
-    "pe_ttm": 15.0
+    "close": 191.0,
+    "date": "2026-12-28",
+    "spread": -2.5,
+    "pe_ttm": 14.9
    }
   },
   {
@@ -91271,11 +91270,11 @@ window.SEED_DATA = {
      1607112000
     ]
    },
-   "fetched_at": "2026-12-27T20:37:31+08:00",
+   "fetched_at": "2026-12-28T23:28:58+08:00",
    "quote": {
     "close": 200.5,
-    "date": "2026-12-24",
-    "spread": 10.5,
+    "date": "2026-12-28",
+    "spread": 0.0,
     "pe_ttm": 17.5
    }
   },
@@ -91784,12 +91783,12 @@ window.SEED_DATA = {
      505314000
     ]
    },
-   "fetched_at": "2026-12-27T20:37:34+08:00",
+   "fetched_at": "2026-12-28T23:29:01+08:00",
    "quote": {
-    "close": 72.6,
-    "date": "2026-12-24",
-    "spread": -0.2,
-    "pe_ttm": 36.9
+    "close": 71.3,
+    "date": "2026-12-28",
+    "spread": -1.3,
+    "pe_ttm": 36.2
    }
   },
   {
@@ -92297,12 +92296,12 @@ window.SEED_DATA = {
      2245691000
     ]
    },
-   "fetched_at": "2026-12-27T20:37:37+08:00",
+   "fetched_at": "2026-12-28T23:29:03+08:00",
    "quote": {
-    "close": 803.0,
-    "date": "2026-12-24",
-    "spread": -9.0,
-    "pe_ttm": 17.5
+    "close": 795.0,
+    "date": "2026-12-28",
+    "spread": -8.0,
+    "pe_ttm": 17.3
    }
   },
   {
@@ -92810,12 +92809,12 @@ window.SEED_DATA = {
      1018674000
     ]
    },
-   "fetched_at": "2026-12-27T20:37:40+08:00",
+   "fetched_at": "2026-12-28T23:29:06+08:00",
    "quote": {
-    "close": 610.0,
-    "date": "2026-12-24",
-    "spread": -3.0,
-    "pe_ttm": 25.7
+    "close": 598.0,
+    "date": "2026-12-28",
+    "spread": -12.0,
+    "pe_ttm": 25.2
    }
   },
   {
@@ -93323,12 +93322,12 @@ window.SEED_DATA = {
      356743000
     ]
    },
-   "fetched_at": "2026-12-27T20:37:43+08:00",
+   "fetched_at": "2026-12-28T23:29:08+08:00",
    "quote": {
-    "close": 86.5,
-    "date": "2026-12-24",
-    "spread": 0.7,
-    "pe_ttm": 28.6
+    "close": 87.1,
+    "date": "2026-12-28",
+    "spread": 0.6,
+    "pe_ttm": 28.8
    }
   },
   {
@@ -93836,12 +93835,12 @@ window.SEED_DATA = {
      1842429000
     ]
    },
-   "fetched_at": "2026-12-27T20:37:47+08:00",
+   "fetched_at": "2026-12-28T23:29:11+08:00",
    "quote": {
-    "close": 33.65,
-    "date": "2026-12-24",
-    "spread": 0.0,
-    "pe_ttm": 8.4
+    "close": 33.05,
+    "date": "2026-12-28",
+    "spread": -0.6,
+    "pe_ttm": 8.2
    }
   },
   {
@@ -94349,11 +94348,11 @@ window.SEED_DATA = {
      1834163000
     ]
    },
-   "fetched_at": "2026-12-27T20:37:50+08:00",
+   "fetched_at": "2026-12-28T23:29:13+08:00",
    "quote": {
-    "close": 52.0,
-    "date": "2026-12-24",
-    "spread": 0.6,
+    "close": 51.1,
+    "date": "2026-12-28",
+    "spread": -0.9,
     "pe_ttm_label": "本益比為負"
    }
   },
@@ -94862,12 +94861,12 @@ window.SEED_DATA = {
      1433963000
     ]
    },
-   "fetched_at": "2026-12-27T20:37:53+08:00",
+   "fetched_at": "2026-12-28T23:29:15+08:00",
    "quote": {
-    "close": 313.0,
-    "date": "2026-12-24",
-    "spread": 11.5,
-    "pe_ttm": 24.2
+    "close": 311.5,
+    "date": "2026-12-28",
+    "spread": -1.5,
+    "pe_ttm": 24.1
    }
   },
   {
@@ -95375,12 +95374,12 @@ window.SEED_DATA = {
      23344071000
     ]
    },
-   "fetched_at": "2026-12-27T20:37:56+08:00",
+   "fetched_at": "2026-12-28T23:29:18+08:00",
    "quote": {
-    "close": 170.0,
-    "date": "2026-12-24",
-    "spread": 0.5,
-    "pe_ttm": 31.2
+    "close": 169.0,
+    "date": "2026-12-28",
+    "spread": -1.0,
+    "pe_ttm": 31.0
    }
   },
   {
@@ -95888,12 +95887,12 @@ window.SEED_DATA = {
      132916000
     ]
    },
-   "fetched_at": "2026-12-27T20:37:59+08:00",
+   "fetched_at": "2026-12-28T23:29:20+08:00",
    "quote": {
-    "close": 30.9,
-    "date": "2026-12-24",
-    "spread": 0.1,
-    "pe_ttm": 26.0
+    "close": 30.45,
+    "date": "2026-12-28",
+    "spread": -0.45,
+    "pe_ttm": 25.6
    }
   },
   {
@@ -96401,11 +96400,11 @@ window.SEED_DATA = {
      203936000
     ]
    },
-   "fetched_at": "2026-12-27T20:38:02+08:00",
+   "fetched_at": "2026-12-28T23:29:23+08:00",
    "quote": {
-    "close": 87.2,
-    "date": "2026-12-24",
-    "spread": 1.8,
+    "close": 89.8,
+    "date": "2026-12-28",
+    "spread": 2.6,
     "pe_ttm_label": "本益比為負"
    }
   },
@@ -96914,12 +96913,12 @@ window.SEED_DATA = {
      226275000
     ]
    },
-   "fetched_at": "2026-12-27T20:38:06+08:00",
+   "fetched_at": "2026-12-28T23:29:26+08:00",
    "quote": {
-    "close": 227.0,
-    "date": "2026-12-24",
-    "spread": 2.0,
-    "pe_ttm": 17.8
+    "close": 222.5,
+    "date": "2026-12-28",
+    "spread": -4.5,
+    "pe_ttm": 17.4
    }
   },
   {
@@ -97427,11 +97426,11 @@ window.SEED_DATA = {
      5994802000
     ]
    },
-   "fetched_at": "2026-12-27T20:38:09+08:00",
+   "fetched_at": "2026-12-28T23:29:28+08:00",
    "quote": {
-    "close": 59.8,
-    "date": "2026-12-24",
-    "spread": 0.5,
+    "close": 59.7,
+    "date": "2026-12-28",
+    "spread": -0.1,
     "pe_ttm": 21.2
    }
   },
@@ -97940,11 +97939,11 @@ window.SEED_DATA = {
      104560000
     ]
    },
-   "fetched_at": "2026-12-27T20:38:12+08:00",
+   "fetched_at": "2026-12-28T23:29:30+08:00",
    "quote": {
     "close": 49.1,
-    "date": "2026-12-24",
-    "spread": 0.35,
+    "date": "2026-12-28",
+    "spread": 0.0,
     "pe_ttm": 3.3
    }
   },
@@ -98453,12 +98452,12 @@ window.SEED_DATA = {
      1850209000
     ]
    },
-   "fetched_at": "2026-12-27T20:38:15+08:00",
+   "fetched_at": "2026-12-28T23:29:33+08:00",
    "quote": {
-    "close": 659.0,
-    "date": "2026-12-24",
-    "spread": 5.0,
-    "pe_ttm": 14.5
+    "close": 654.0,
+    "date": "2026-12-28",
+    "spread": -5.0,
+    "pe_ttm": 14.4
    }
   },
   {
@@ -98966,11 +98965,11 @@ window.SEED_DATA = {
      214443000
     ]
    },
-   "fetched_at": "2026-12-27T20:38:18+08:00",
+   "fetched_at": "2026-12-28T23:29:35+08:00",
    "quote": {
-    "close": 218.0,
-    "date": "2026-12-24",
-    "spread": 2.5,
+    "close": 222.0,
+    "date": "2026-12-28",
+    "spread": 4.0,
     "pe_ttm_label": "本益比為負"
    }
   },
@@ -99479,12 +99478,12 @@ window.SEED_DATA = {
      2848460000
     ]
    },
-   "fetched_at": "2026-12-27T20:38:22+08:00",
+   "fetched_at": "2026-12-28T23:29:38+08:00",
    "quote": {
-    "close": 28.05,
-    "date": "2026-12-24",
-    "spread": 0.2,
-    "pe_ttm": 19.5
+    "close": 27.65,
+    "date": "2026-12-28",
+    "spread": -0.4,
+    "pe_ttm": 19.2
    }
   },
   {
@@ -99992,12 +99991,12 @@ window.SEED_DATA = {
      311235000
     ]
    },
-   "fetched_at": "2026-12-27T20:38:29+08:00",
+   "fetched_at": "2026-12-28T23:29:40+08:00",
    "quote": {
-    "close": 337.5,
-    "date": "2026-12-24",
-    "spread": 0.0,
-    "pe_ttm": 40.8
+    "close": 323.0,
+    "date": "2026-12-28",
+    "spread": -14.5,
+    "pe_ttm": 39.0
    }
   },
   {
@@ -100505,12 +100504,12 @@ window.SEED_DATA = {
      3710817000
     ]
    },
-   "fetched_at": "2026-12-27T20:38:32+08:00",
+   "fetched_at": "2026-12-28T23:29:43+08:00",
    "quote": {
-    "close": 145.0,
-    "date": "2026-12-24",
-    "spread": 2.0,
-    "pe_ttm": 16.3
+    "close": 147.5,
+    "date": "2026-12-28",
+    "spread": 2.5,
+    "pe_ttm": 16.6
    }
   },
   {
@@ -101018,12 +101017,12 @@ window.SEED_DATA = {
      2504433000
     ]
    },
-   "fetched_at": "2026-12-27T20:38:35+08:00",
+   "fetched_at": "2026-12-28T23:29:45+08:00",
    "quote": {
-    "close": 124.0,
-    "date": "2026-12-24",
-    "spread": 1.0,
-    "pe_ttm": 17.5
+    "close": 126.5,
+    "date": "2026-12-28",
+    "spread": 2.5,
+    "pe_ttm": 17.9
    }
   },
   {
@@ -101531,18 +101530,18 @@ window.SEED_DATA = {
      4983415000
     ]
    },
-   "fetched_at": "2026-12-27T20:38:38+08:00",
+   "fetched_at": "2026-12-28T23:29:48+08:00",
    "quote": {
-    "close": 159.5,
-    "date": "2026-12-24",
-    "spread": -1.5,
-    "pe_ttm": 14.8
+    "close": 155.5,
+    "date": "2026-12-28",
+    "spread": -4.0,
+    "pe_ttm": 14.4
    }
   },
   {
    "id": "6442",
    "name": "光聖",
-   "industry": "電子工業",
+   "industry": "通信網路業",
    "theme": "電子工業",
    "has_contract_liab": false,
    "quarters": [
@@ -102044,12 +102043,12 @@ window.SEED_DATA = {
      1626628000
     ]
    },
-   "fetched_at": "2026-12-27T20:38:41+08:00",
+   "fetched_at": "2026-12-28T23:29:50+08:00",
    "quote": {
-    "close": 893.0,
-    "date": "2026-12-24",
-    "spread": 4.0,
-    "pe_ttm": 20.2
+    "close": 924.0,
+    "date": "2026-12-28",
+    "spread": 31.0,
+    "pe_ttm": 20.9
    }
   },
   {
@@ -102557,12 +102556,12 @@ window.SEED_DATA = {
      494795000
     ]
    },
-   "fetched_at": "2026-12-27T20:38:44+08:00",
+   "fetched_at": "2026-12-28T23:29:53+08:00",
    "quote": {
-    "close": 43.0,
-    "date": "2026-12-24",
-    "spread": -0.25,
-    "pe_ttm": 13.5
+    "close": 42.6,
+    "date": "2026-12-28",
+    "spread": -0.4,
+    "pe_ttm": 13.4
    }
   },
   {
@@ -103070,11 +103069,11 @@ window.SEED_DATA = {
      43308000
     ]
    },
-   "fetched_at": "2026-12-27T20:38:48+08:00",
+   "fetched_at": "2026-12-28T23:29:55+08:00",
    "quote": {
-    "close": 43.55,
-    "date": "2026-12-24",
-    "spread": 0.5,
+    "close": 43.75,
+    "date": "2026-12-28",
+    "spread": 0.2,
     "pe_ttm_label": "本益比為負"
    }
   },
@@ -103583,12 +103582,12 @@ window.SEED_DATA = {
      651534000
     ]
    },
-   "fetched_at": "2026-12-27T20:38:51+08:00",
+   "fetched_at": "2026-12-28T23:29:57+08:00",
    "quote": {
-    "close": 222.5,
-    "date": "2026-12-24",
-    "spread": -2.5,
-    "pe_ttm": 11.4
+    "close": 224.0,
+    "date": "2026-12-28",
+    "spread": 1.5,
+    "pe_ttm": 11.5
    }
   },
   {
@@ -104096,12 +104095,12 @@ window.SEED_DATA = {
      678868000
     ]
    },
-   "fetched_at": "2026-12-27T20:38:54+08:00",
+   "fetched_at": "2026-12-28T23:30:00+08:00",
    "quote": {
-    "close": 36.75,
-    "date": "2026-12-24",
-    "spread": 0.55,
-    "pe_ttm": 9.7
+    "close": 36.15,
+    "date": "2026-12-28",
+    "spread": -0.6,
+    "pe_ttm": 9.6
    }
   },
   {
@@ -104609,12 +104608,12 @@ window.SEED_DATA = {
      883657000
     ]
    },
-   "fetched_at": "2026-12-27T20:38:57+08:00",
+   "fetched_at": "2026-12-28T23:30:02+08:00",
    "quote": {
-    "close": 159.0,
-    "date": "2026-12-24",
-    "spread": 2.0,
-    "pe_ttm": 11.0
+    "close": 158.0,
+    "date": "2026-12-28",
+    "spread": -1.0,
+    "pe_ttm": 10.9
    }
   },
   {
@@ -105122,12 +105121,12 @@ window.SEED_DATA = {
      7806574000
     ]
    },
-   "fetched_at": "2026-12-27T20:39:00+08:00",
+   "fetched_at": "2026-12-28T23:30:05+08:00",
    "quote": {
-    "close": 294.5,
-    "date": "2026-12-24",
-    "spread": 9.0,
-    "pe_ttm": 13.4
+    "close": 306.0,
+    "date": "2026-12-28",
+    "spread": 11.5,
+    "pe_ttm": 13.9
    }
   },
   {
@@ -105635,12 +105634,12 @@ window.SEED_DATA = {
      4351890000
     ]
    },
-   "fetched_at": "2026-12-27T20:39:03+08:00",
+   "fetched_at": "2026-12-28T23:30:07+08:00",
    "quote": {
-    "close": 33.45,
-    "date": "2026-12-24",
-    "spread": 0.7,
-    "pe_ttm": 28.6
+    "close": 32.6,
+    "date": "2026-12-28",
+    "spread": -0.85,
+    "pe_ttm": 27.9
    }
   },
   {
@@ -106148,12 +106147,12 @@ window.SEED_DATA = {
      339075000
     ]
    },
-   "fetched_at": "2026-12-27T20:39:07+08:00",
+   "fetched_at": "2026-12-28T23:30:10+08:00",
    "quote": {
-    "close": 174.5,
-    "date": "2026-12-24",
-    "spread": -3.0,
-    "pe_ttm": 21.3
+    "close": 174.0,
+    "date": "2026-12-28",
+    "spread": -0.5,
+    "pe_ttm": 21.2
    }
   },
   {
@@ -106661,12 +106660,12 @@ window.SEED_DATA = {
      1945522000
     ]
    },
-   "fetched_at": "2026-12-27T20:39:10+08:00",
+   "fetched_at": "2026-12-28T23:30:13+08:00",
    "quote": {
-    "close": 69.8,
-    "date": "2026-12-24",
-    "spread": -1.5,
-    "pe_ttm": 29.0
+    "close": 67.3,
+    "date": "2026-12-28",
+    "spread": -2.5,
+    "pe_ttm": 27.9
    }
   },
   {
@@ -107174,12 +107173,12 @@ window.SEED_DATA = {
      546401000
     ]
    },
-   "fetched_at": "2026-12-27T20:39:13+08:00",
+   "fetched_at": "2026-12-28T23:30:15+08:00",
    "quote": {
-    "close": 19.95,
-    "date": "2026-12-24",
-    "spread": -0.05,
-    "pe_ttm": 51.2
+    "close": 19.5,
+    "date": "2026-12-28",
+    "spread": -0.45,
+    "pe_ttm": 50.0
    }
   },
   {
@@ -107687,12 +107686,12 @@ window.SEED_DATA = {
      844928000
     ]
    },
-   "fetched_at": "2026-12-27T20:39:17+08:00",
+   "fetched_at": "2026-12-28T23:30:18+08:00",
    "quote": {
-    "close": 30.05,
-    "date": "2026-12-24",
-    "spread": 0.0,
-    "pe_ttm": 7.9
+    "close": 29.4,
+    "date": "2026-12-28",
+    "spread": -0.65,
+    "pe_ttm": 7.8
    }
   },
   {
@@ -108200,12 +108199,12 @@ window.SEED_DATA = {
      17139108000
     ]
    },
-   "fetched_at": "2026-12-27T20:39:20+08:00",
+   "fetched_at": "2026-12-28T23:30:21+08:00",
    "quote": {
-    "close": 75.1,
-    "date": "2026-12-24",
-    "spread": 2.1,
-    "pe_ttm": 13.7
+    "close": 69.3,
+    "date": "2026-12-28",
+    "spread": -5.8,
+    "pe_ttm": 12.7
    }
   },
   {
@@ -108713,12 +108712,12 @@ window.SEED_DATA = {
      204984000
     ]
    },
-   "fetched_at": "2026-12-27T20:39:24+08:00",
+   "fetched_at": "2026-12-28T23:30:25+08:00",
    "quote": {
-    "close": 53.9,
-    "date": "2026-12-24",
-    "spread": -0.5,
-    "pe_ttm": 53.9
+    "close": 52.0,
+    "date": "2026-12-28",
+    "spread": -1.9,
+    "pe_ttm": 52.0
    }
   },
   {
@@ -109226,12 +109225,12 @@ window.SEED_DATA = {
      2201647000
     ]
    },
-   "fetched_at": "2026-12-27T20:39:27+08:00",
+   "fetched_at": "2026-12-28T23:30:28+08:00",
    "quote": {
-    "close": 76.0,
-    "date": "2026-12-24",
-    "spread": -0.1,
-    "pe_ttm": 11.8
+    "close": 74.3,
+    "date": "2026-12-28",
+    "spread": -1.7,
+    "pe_ttm": 11.6
    }
   },
   {
@@ -109739,11 +109738,11 @@ window.SEED_DATA = {
      1089029000
     ]
    },
-   "fetched_at": "2026-12-27T20:39:30+08:00",
+   "fetched_at": "2026-12-28T23:30:30+08:00",
    "quote": {
-    "close": 75.3,
-    "date": "2026-12-24",
-    "spread": 0.0,
+    "close": 75.2,
+    "date": "2026-12-28",
+    "spread": -0.1,
     "pe_ttm": 21.0
    }
   },
@@ -110252,12 +110251,12 @@ window.SEED_DATA = {
      752734000
     ]
    },
-   "fetched_at": "2026-12-27T20:39:33+08:00",
+   "fetched_at": "2026-12-28T23:30:33+08:00",
    "quote": {
-    "close": 120.5,
-    "date": "2026-12-24",
-    "spread": 4.0,
-    "pe_ttm": 39.3
+    "close": 118.0,
+    "date": "2026-12-28",
+    "spread": -2.5,
+    "pe_ttm": 38.4
    }
   },
   {
@@ -110765,18 +110764,18 @@ window.SEED_DATA = {
      865611000
     ]
    },
-   "fetched_at": "2026-12-27T20:39:36+08:00",
+   "fetched_at": "2026-12-28T23:30:35+08:00",
    "quote": {
-    "close": 197.0,
-    "date": "2026-12-24",
-    "spread": 5.0,
-    "pe_ttm": 27.2
+    "close": 193.0,
+    "date": "2026-12-28",
+    "spread": -4.0,
+    "pe_ttm": 26.7
    }
   },
   {
    "id": "6191",
    "name": "精成科",
-   "industry": "電子零組件業",
+   "industry": "電子工業",
    "theme": "PCB板廠",
    "has_contract_liab": false,
    "quarters": [
@@ -111278,12 +111277,12 @@ window.SEED_DATA = {
      5665902000
     ]
    },
-   "fetched_at": "2026-12-27T20:39:39+08:00",
+   "fetched_at": "2026-12-28T23:30:38+08:00",
    "quote": {
-    "close": 73.1,
-    "date": "2026-12-24",
-    "spread": 0.0,
-    "pe_ttm": 12.9
+    "close": 74.7,
+    "date": "2026-12-28",
+    "spread": 1.6,
+    "pe_ttm": 13.2
    }
   },
   {
@@ -111791,11 +111790,11 @@ window.SEED_DATA = {
      599332000
     ]
    },
-   "fetched_at": "2026-12-27T20:39:42+08:00",
+   "fetched_at": "2026-12-28T23:30:41+08:00",
    "quote": {
-    "close": 94.9,
-    "date": "2026-12-24",
-    "spread": 0.5,
+    "close": 94.8,
+    "date": "2026-12-28",
+    "spread": -0.1,
     "pe_ttm": 12.1
    }
   },
@@ -112304,11 +112303,11 @@ window.SEED_DATA = {
      1552035000
     ]
    },
-   "fetched_at": "2026-12-27T20:39:45+08:00",
+   "fetched_at": "2026-12-28T23:30:44+08:00",
    "quote": {
-    "close": 9.33,
-    "date": "2026-12-24",
-    "spread": 0.02,
+    "close": 9.37,
+    "date": "2026-12-28",
+    "spread": 0.04,
     "pe_ttm_label": "本益比為負"
    }
   },
@@ -112817,12 +112816,12 @@ window.SEED_DATA = {
      2250416000
     ]
    },
-   "fetched_at": "2026-12-27T20:39:48+08:00",
+   "fetched_at": "2026-12-28T23:30:47+08:00",
    "quote": {
-    "close": 256.5,
-    "date": "2026-12-24",
-    "spread": -3.0,
-    "pe_ttm": 11.0
+    "close": 253.0,
+    "date": "2026-12-28",
+    "spread": -3.5,
+    "pe_ttm": 10.8
    }
   },
   {
@@ -113330,11 +113329,11 @@ window.SEED_DATA = {
      227227000
     ]
    },
-   "fetched_at": "2026-12-27T20:39:51+08:00",
+   "fetched_at": "2026-12-28T23:30:49+08:00",
    "quote": {
-    "close": 32.85,
-    "date": "2026-12-24",
-    "spread": 0.45,
+    "close": 31.9,
+    "date": "2026-12-28",
+    "spread": -0.95,
     "pe_ttm_label": "本益比為負"
    }
   },
@@ -113843,12 +113842,12 @@ window.SEED_DATA = {
      949910000
     ]
    },
-   "fetched_at": "2026-12-27T20:39:55+08:00",
+   "fetched_at": "2026-12-28T23:30:52+08:00",
    "quote": {
-    "close": 573.0,
-    "date": "2026-12-24",
-    "spread": 1.0,
-    "pe_ttm": 42.1
+    "close": 570.0,
+    "date": "2026-12-28",
+    "spread": -3.0,
+    "pe_ttm": 41.9
    }
   },
   {
@@ -114356,12 +114355,12 @@ window.SEED_DATA = {
      27674213000
     ]
    },
-   "fetched_at": "2026-12-27T20:39:58+08:00",
+   "fetched_at": "2026-12-28T23:30:54+08:00",
    "quote": {
-    "close": 125.5,
-    "date": "2026-12-24",
-    "spread": 0.0,
-    "pe_ttm": 22.7
+    "close": 124.0,
+    "date": "2026-12-28",
+    "spread": -1.5,
+    "pe_ttm": 22.4
    }
   },
   {
@@ -114869,12 +114868,12 @@ window.SEED_DATA = {
      101224000
     ]
    },
-   "fetched_at": "2026-12-27T20:40:01+08:00",
+   "fetched_at": "2026-12-28T23:30:57+08:00",
    "quote": {
-    "close": 134.0,
-    "date": "2026-12-24",
-    "spread": -2.5,
-    "pe_ttm": 382.9
+    "close": 132.0,
+    "date": "2026-12-28",
+    "spread": -2.0,
+    "pe_ttm": 377.1
    }
   },
   {
@@ -115382,11 +115381,11 @@ window.SEED_DATA = {
      1964319000
     ]
    },
-   "fetched_at": "2026-12-27T20:40:04+08:00",
+   "fetched_at": "2026-12-28T23:30:59+08:00",
    "quote": {
-    "close": 36.4,
-    "date": "2026-12-24",
-    "spread": 0.75,
+    "close": 36.8,
+    "date": "2026-12-28",
+    "spread": 0.4,
     "pe_ttm_label": "本益比為負"
    }
   },
@@ -115895,12 +115894,12 @@ window.SEED_DATA = {
      16727245000
     ]
    },
-   "fetched_at": "2026-12-26T20:25:02+08:00",
+   "fetched_at": "2026-12-28T23:31:02+08:00",
    "quote": {
-    "close": 24.6,
-    "date": "2026-12-24",
-    "spread": 0.4,
-    "pe_ttm": 20.5
+    "close": 24.05,
+    "date": "2026-12-28",
+    "spread": -0.55,
+    "pe_ttm": 20.0
    }
   },
   {
@@ -115910,7 +115909,6 @@ window.SEED_DATA = {
    "theme": "紡織纖維",
    "has_contract_liab": false,
    "quarters": [
-    "2023Q2",
     "2023Q3",
     "2023Q4",
     "2024Q1",
@@ -115922,11 +115920,11 @@ window.SEED_DATA = {
     "2025Q3",
     "2025Q4",
     "2026Q1",
-    "2026Q2"
+    "2026Q2",
+    "2026Q3"
    ],
    "balance": {
     "ar": [
-     1998266000.0,
      3358852000.0,
      1526570000.0,
      1085110000.0,
@@ -115938,10 +115936,10 @@ window.SEED_DATA = {
      266210000.0,
      899191000.0,
      745867000.0,
-     929968000.0
+     929968000.0,
+     876948000.0
     ],
     "inventory": [
-     5235292000.0,
      4627138000.0,
      4843329000.0,
      3947260000.0,
@@ -115953,7 +115951,8 @@ window.SEED_DATA = {
      4309768000.0,
      5034259000.0,
      4180497000.0,
-     5362046000.0
+     5362046000.0,
+     4897078000.0
     ],
     "contract_liab": [
      null,
@@ -115971,7 +115970,6 @@ window.SEED_DATA = {
      null
     ],
     "total_assets": [
-     22047454000.0,
      24221548000.0,
      24875741000.0,
      25703445000.0,
@@ -115983,10 +115981,10 @@ window.SEED_DATA = {
      22039902000.0,
      23904412000.0,
      24442461000.0,
-     23966704000.0
+     23966704000.0,
+     23168885000.0
     ],
     "total_liab": [
-     8298737000.0,
      8976079000.0,
      8948902000.0,
      12421962000.0,
@@ -115998,10 +115996,10 @@ window.SEED_DATA = {
      8925411000.0,
      9730259000.0,
      11362715000.0,
-     10077182000.0
+     10077182000.0,
+     9764289000.0
     ],
     "equity": [
-     13748717000.0,
      15245469000.0,
      15926839000.0,
      13281483000.0,
@@ -116013,10 +116011,10 @@ window.SEED_DATA = {
      13114491000.0,
      14174153000.0,
      13079746000.0,
-     13889522000.0
+     13889522000.0,
+     13404596000.0
     ],
     "cash": [
-     2146007000.0,
      2525153000.0,
      3014226000.0,
      3903850000.0,
@@ -116028,10 +116026,10 @@ window.SEED_DATA = {
      2011803000.0,
      2624188000.0,
      3018543000.0,
-     2254901000.0
+     2254901000.0,
+     1998764000.0
     ],
     "current_assets": [
-     15514768000.0,
      17633159000.0,
      18418561000.0,
      19128876000.0,
@@ -116043,10 +116041,10 @@ window.SEED_DATA = {
      14400014000.0,
      15904934000.0,
      16529381000.0,
-     16020657000.0
+     16020657000.0,
+     15323937000.0
     ],
     "current_liab": [
-     7863687000.0,
      8589618000.0,
      8597377000.0,
      12064484000.0,
@@ -116058,10 +116056,10 @@ window.SEED_DATA = {
      7949673000.0,
      8564692000.0,
      10203621000.0,
-     8894674000.0
+     8894674000.0,
+     8590812000.0
     ],
     "ap": [
-     1883502000.0,
      2068361000.0,
      2052442000.0,
      1676640000.0,
@@ -116073,10 +116071,10 @@ window.SEED_DATA = {
      2065774000.0,
      2069639000.0,
      1744528000.0,
-     2474208000.0
+     2474208000.0,
+     2079498000.0
     ],
     "st_borrow": [
-     1530285000.0,
      1809751000.0,
      1553224000.0,
      1396299000.0,
@@ -116088,10 +116086,10 @@ window.SEED_DATA = {
      1350278000.0,
      1300353000.0,
      1308756000.0,
-     1281405000.0
+     1281405000.0,
+     1299799000.0
     ],
     "noncurrent_liab": [
-     435050000.0,
      386461000.0,
      351525000.0,
      357478000.0,
@@ -116103,10 +116101,10 @@ window.SEED_DATA = {
      975738000.0,
      1165567000.0,
      1159094000.0,
-     1182508000.0
+     1182508000.0,
+     1173477000.0
     ],
     "ppe": [
-     5281255000.0,
      5365358000.0,
      5263761000.0,
      5371963000.0,
@@ -116118,12 +116116,12 @@ window.SEED_DATA = {
      5825294000.0,
      5977918000.0,
      5985033000.0,
-     5960397000.0
+     5960397000.0,
+     5926689000.0
     ]
    },
    "income": {
     "revenue": [
-     7224107000.0,
      9272068000.0,
      8128290000.0,
      8608029000.0,
@@ -116135,10 +116133,10 @@ window.SEED_DATA = {
      8889004000.0,
      7926096000.0,
      8896989000.0,
-     8165841000.0
+     8165841000.0,
+     9483925000.0
     ],
     "cogs": [
-     5446937000.0,
      6786020000.0,
      6001775000.0,
      6270989000.0,
@@ -116150,10 +116148,10 @@ window.SEED_DATA = {
      6897150000.0,
      5807243000.0,
      6570953000.0,
-     6176040000.0
+     6176040000.0,
+     7125292000.0
     ],
     "gross": [
-     1777170000.0,
      2486048000.0,
      2126515000.0,
      2337040000.0,
@@ -116165,10 +116163,10 @@ window.SEED_DATA = {
      1991854000.0,
      2118853000.0,
      2326036000.0,
-     1989801000.0
+     1989801000.0,
+     2358633000.0
     ],
     "op_exp": [
-     786622000.0,
      1014262000.0,
      966185000.0,
      985405000.0,
@@ -116180,10 +116178,10 @@ window.SEED_DATA = {
      899921000.0,
      1052086000.0,
      948694000.0,
-     903470000.0
+     903470000.0,
+     1071539000.0
     ],
     "op_income": [
-     990548000.0,
      1471786000.0,
      1160330000.0,
      1351635000.0,
@@ -116195,10 +116193,10 @@ window.SEED_DATA = {
      1091933000.0,
      1066767000.0,
      1377342000.0,
-     1086331000.0
+     1086331000.0,
+     1287094000.0
     ],
     "nonop": [
-     57829000.0,
      176070000.0,
      -34665000.0,
      67560000.0,
@@ -116210,10 +116208,10 @@ window.SEED_DATA = {
      -9504000.0,
      6697000.0,
      -20459000.0,
-     -14721000.0
+     -14721000.0,
+     -38058000.0
     ],
     "pre_tax": [
-     1048377000.0,
      1647856000.0,
      1125665000.0,
      1419195000.0,
@@ -116225,10 +116223,10 @@ window.SEED_DATA = {
      1082429000.0,
      1073464000.0,
      1356883000.0,
-     1071610000.0
+     1071610000.0,
+     1249036000.0
     ],
     "net": [
-     826367000.0,
      1330246000.0,
      925263000.0,
      1124286000.0,
@@ -116240,10 +116238,10 @@ window.SEED_DATA = {
      870492000.0,
      881060000.0,
      1077406000.0,
-     835429000.0
+     835429000.0,
+     988735000.0
     ],
     "eps": [
-     3.33,
      5.47,
      3.78,
      4.63,
@@ -116255,10 +116253,10 @@ window.SEED_DATA = {
      3.48,
      3.52,
      4.35,
-     3.3
+     3.3,
+     3.97
     ],
     "gross_margin": [
-     0.24600549244356432,
      0.2681222786545569,
      0.2616189875115184,
      0.27149536787108874,
@@ -116270,13 +116268,13 @@ window.SEED_DATA = {
      0.22408067315528263,
      0.2673261842904754,
      0.26144080879497544,
-     0.24367373795301672
+     0.24367373795301672,
+     0.24869798105742086
     ]
    },
    "cashflow": {
     "op_cf": [
      null,
-     1382673000.0,
      2135017000.0,
      1423228000.0,
      1115416000.0,
@@ -116287,11 +116285,11 @@ window.SEED_DATA = {
      1070955000.0,
      685716000.0,
      1283017000.0,
-     956600000.0
+     956600000.0,
+     1097729000.0
     ],
     "inv_cf": [
      null,
-     -1247190000.0,
      -1238238000.0,
      -436391000.0,
      1215241000.0,
@@ -116302,11 +116300,11 @@ window.SEED_DATA = {
      -189037000.0,
      -67946000.0,
      -850625000.0,
-     568074000.0
+     568074000.0,
+     175994000.0
     ],
     "fin_cf": [
      null,
-     165471000.0,
      -300889000.0,
      -187735000.0,
      -3946330000.0,
@@ -116317,11 +116315,11 @@ window.SEED_DATA = {
      -1282766000.0,
      -75033000.0,
      -80440000.0,
-     -2282862000.0
+     -2282862000.0,
+     -1532907000.0
     ],
     "capex": [
      null,
-     -166877000.0,
      -113546000.0,
      -103717000.0,
      -141149000.0,
@@ -116332,11 +116330,11 @@ window.SEED_DATA = {
      -157103000.0,
      -133143000.0,
      -99356000.0,
-     -109274000.0
+     -109274000.0,
+     -88659000.0
     ],
     "fcf": [
      null,
-     1215796000.0,
      2021471000.0,
      1319511000.0,
      974267000.0,
@@ -116347,13 +116345,12 @@ window.SEED_DATA = {
      913852000.0,
      552573000.0,
      1183661000.0,
-     847326000.0
+     847326000.0,
+     1009070000.0
     ]
    },
    "month_rev": {
     "months": [
-     "2024-08",
-     "2024-09",
      "2024-10",
      "2024-11",
      "2024-12",
@@ -116377,11 +116374,11 @@ window.SEED_DATA = {
      "2026-06",
      "2026-07",
      "2026-08",
-     "2026-09"
+     "2026-09",
+     "2026-10",
+     "2026-11"
     ],
     "values": [
-     4110109000,
-     3291362000,
      2647647000,
      2580773000,
      3528072000,
@@ -116405,15 +116402,17 @@ window.SEED_DATA = {
      2851147000,
      2999331000,
      3554003000,
-     2930592000
+     2930592000,
+     2448949000,
+     3003288000
     ]
    },
-   "fetched_at": "2026-10-29T20:16:44+08:00",
+   "fetched_at": "2026-12-28T23:31:04+08:00",
    "quote": {
-    "close": 206.5,
-    "date": "2026-10-29",
-    "spread": -1.5,
-    "pe_ttm": 14.1
+    "close": 289.0,
+    "date": "2026-12-28",
+    "spread": -3.0,
+    "pe_ttm": 19.1
    }
   },
   {
